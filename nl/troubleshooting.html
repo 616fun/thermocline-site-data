@@ -71,7 +71,7 @@
 <div class="doc-hero" style="--photo:url('../images/wreck-hatch.jpg')">
   <div class="wrap">
     <h1>Problemen oplossen</h1>
-    <p>Zoek hieronder je probleem. Elk begint met wat je het snelst kunt controleren. Bijgewerkt op 18 november 2026.</p>
+    <p>Zoek hieronder je probleem. Elk begint met wat je het snelst kunt controleren. Bijgewerkt op 30 november 2026.</p>
   </div>
 </div>
 
@@ -87,6 +87,7 @@
       <li><a href="#numbers">Gas en SAC</a></li>
       <li><a href="#photos">Foto's</a></li>
       <li><a href="#sites">Duikstekken en de Watch</a></li>
+      <li><a href="#cards">Kaarten</a></li>
       <li><a href="#send-log">Een melding sturen</a></li>
     </ol>
     </details>
@@ -125,7 +126,15 @@
       </details>
       <details id="no-new-dives">
         <summary>‘Geen nieuwe duiken’</summary>
-        <p>Alleen duiken die nieuwer zijn dan je laatste download, worden opgehaald. Heb je een duik verwijderd en wil je hem terug, zet dan <strong>Download elke duik op de computer</strong> aan en download opnieuw. Duiken die al in je logboek staan, worden overgeslagen.</p>
+        <p>Alleen duiken die nieuwer zijn dan de nieuwste duik van deze computer in je logboek, worden gedownload. Heb je een oudere duik verwijderd en wil je hem terug, zet dan <strong>Download elke duik op de computer</strong> aan en download opnieuw. Duiken die al in je logboek staan, worden overgeslagen.</p>
+      </details>
+      <details id="deleted-came-back">
+        <summary>Een duik die ik had verwijderd, kwam terug na een download</summary>
+        <p>Als het de nieuwste duik van die computer was, staat hij niet meer in je logboek, dus biedt de volgende download hem als nieuw aan. Wil je hem weglaten, vink hem dan uit voordat je <strong>Bewaar</strong> kiest. Hij wordt weer aangeboden tot er een nieuwere duik van die computer in je logboek staat.</p>
+      </details>
+      <details id="dive-number">
+        <summary>Een duik die ik terughaalde, heeft een ander nummer</summary>
+        <p>Een oudere duik krijgt het ongebruikte nummer tussen de duiken ervoor en erna. Is dat er niet, dan krijgt hij het volgende nummer na je nieuwste duik. Je kunt het nummer van een duik veranderen in <strong>Wijzig</strong>.</p>
       </details>
       <details id="download-stopped">
         <summary>De download stopte halverwege</summary>
@@ -336,6 +345,28 @@
       <details id="watch-spot-gone">
         <summary>Een plek is van het horloge verdwenen</summary>
         <p>Dat is de bedoeling. Een plek verdwijnt van het horloge zodra hij op de iPhone is bevestigd of verworpen. Een bevestigde plek is een duikstek in je logboek en wordt naar je andere apparaten gesynchroniseerd.</p>
+      </details>
+    </div>
+    </section>
+
+    <section class="faq-group">
+    <h2 id="cards">Brevetkaarten</h2>
+    <div class="faq">
+      <details id="card-misread">
+        <summary>De gegevens van een kaart zijn verkeerd gelezen, of helemaal niet</summary>
+        <p>Het lezen van een kaart is een voorstel: elk veld dat is ingevuld, staat in oranje zodat je het kunt controleren, en je kunt ze allemaal overschrijven. Glanzende, verhoogde of holografische letters worden minder betrouwbaar gelezen. Maak de foto recht van voren, in gelijkmatig licht zonder schittering, met de kaart over het grootste deel van de foto. Op veel kaarten staan de gegevens op de achterkant, dus voeg beide kanten toe.</p>
+      </details>
+      <details id="card-agency">
+        <summary>Bewaar blijft grijs bij een nieuwe kaart</summary>
+        <p>Een kaart heeft een organisatie nodig. Een nieuwe kaart begint zonder, en de tekst van de kaart vult die alleen in als de naam van de organisatie erop staat. Kies hem onder <strong>Organisatie</strong> en bewaar dan.</p>
+      </details>
+      <details id="card-duplicate">
+        <summary>Ik heb een kaart opnieuw toegevoegd en één exemplaar verdween</summary>
+        <p>Twee kaarten met dezelfde organisatie, cursus en hetzelfde kaartnummer zijn hetzelfde brevet, dus Thermocline bewaart één exemplaar, met de foto's van dat exemplaar. Eerst wordt een herstelpunt met de naam <strong>Vóór het samenvoegen van dubbele duiken</strong> bewaard (<span class="path">Profiel → Je gegevens → Herstelpunten</span> op de iPhone, <span class="path">Instellingen → Herstelpunten</span> op de Mac). Om de foto's van een kaart te veranderen, open je de kaart, kies je <strong>Wijzig</strong> en vervang je ze.</p>
+      </details>
+      <details id="card-mac-choose">
+        <summary>Op de Mac deed Kies afbeelding… niets</summary>
+        <p>Mac-builds vóór 23 negeerden de gekozen afbeelding. Werk de Mac-app bij en kies de afbeelding opnieuw.</p>
       </details>
     </div>
     </section>

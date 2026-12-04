@@ -71,7 +71,7 @@
 <div class="doc-hero" style="--photo:url('../images/wreck-hatch.jpg')">
   <div class="wrap">
     <h1>Fejlfinding</h1>
-    <p>Find dit problem nedenfor. Hvert punkt starter med det hurtigste, du kan tjekke. Opdateret 18. november 2026.</p>
+    <p>Find dit problem nedenfor. Hvert punkt starter med det hurtigste, du kan tjekke. Opdateret 30. november 2026.</p>
   </div>
 </div>
 
@@ -87,6 +87,7 @@
       <li><a href="#numbers">Gas og SAC</a></li>
       <li><a href="#photos">Fotos</a></li>
       <li><a href="#sites">Dykkersteder og uret</a></li>
+      <li><a href="#cards">Kort</a></li>
       <li><a href="#send-log">Send en rapport</a></li>
     </ol>
     </details>
@@ -125,7 +126,15 @@
       </details>
       <details id="no-new-dives">
         <summary>"Ingen nye dyk"</summary>
-        <p>Kun dyk, der er nyere end din seneste hentning, hentes. Hvis du har slettet et dyk og vil have det tilbage, så slå <strong>Hent alle dyk på computeren</strong> til, og hent igen. Dyk, der allerede er i din logbog, springes over.</p>
+        <p>Kun dyk, der er nyere end det nyeste dyk fra denne computer i din logbog, hentes. Hvis du har slettet et ældre dyk og vil have det tilbage, så slå <strong>Hent alle dyk på computeren</strong> til, og hent igen. Dyk, der allerede er i din logbog, springes over.</p>
+      </details>
+      <details id="deleted-came-back">
+        <summary>Et dyk, jeg slettede, kom tilbage efter en hentning</summary>
+        <p>Hvis det var det nyeste dyk fra den computer, er det ikke længere i din logbog, så næste hentning tilbyder det som nyt. Fjern fluebenet ved det, før du vælger <strong>Behold</strong>, hvis du vil udelade det. Det tilbydes igen, indtil et nyere dyk fra den computer er i din logbog.</p>
+      </details>
+      <details id="dive-number">
+        <summary>Et dyk, jeg har fået tilbage, har et andet nummer</summary>
+        <p>Et ældre dyk får det ubrugte nummer mellem dykkene før og efter det. Hvis der ikke er noget, får det det næste nummer efter dit nyeste dyk. Du kan ændre et dyks nummer under <strong>Rediger</strong>.</p>
       </details>
       <details id="download-stopped">
         <summary>Hentningen stoppede halvvejs</summary>
@@ -336,6 +345,28 @@
       <details id="watch-spot-gone">
         <summary>Et punkt forsvandt fra uret</summary>
         <p>Det er forventet. Et punkt forsvinder fra uret, når det er bekræftet eller kasseret på iPhone. Et bekræftet punkt er et dykkersted i din logbog og synkroniseres til dine andre enheder.</p>
+      </details>
+    </div>
+    </section>
+
+    <section class="faq-group">
+    <h2 id="cards">Certifikatkort</h2>
+    <div class="faq">
+      <details id="card-misread">
+        <summary>Et korts oplysninger blev læst forkert eller slet ikke</summary>
+        <p>Læsningen af et kort er et forslag: Hvert felt, den udfyldte, vises med orange, så du kan tjekke det, og du kan skrive hen over dem alle. Blanke, prægede eller holografiske bogstaver læses mindre pålideligt. Tag fotoet lige forfra i jævnt lys uden genskin, med kortet over det meste af billedet. Mange kort har oplysningerne på bagsiden, så tilføj begge sider.</p>
+      </details>
+      <details id="card-agency">
+        <summary>Gem forbliver gråt på et nyt kort</summary>
+        <p>Et kort skal have en organisation. Et nyt kort starter uden, og kortets tekst udfylder den kun, når organisationens navn er trykt på det. Vælg den under <strong>Organisation</strong>, og gem.</p>
+      </details>
+      <details id="card-duplicate">
+        <summary>Jeg tilføjede et kort igen, og den ene kopi forsvandt</summary>
+        <p>To kort med samme organisation, kursus og kortnummer er det samme certifikat, så Thermocline beholder én kopi med den kopis fotos. Et gendannelsespunkt med navnet <strong>Før fletning af dubletter</strong> gemmes først (<span class="path">Profil → Dine data → Gendannelsespunkter</span> på iPhone, <span class="path">Indstillinger → Gendannelsespunkter</span> på Mac). Hvis du vil ændre et korts fotos, så åbn kortet, vælg <strong>Rediger</strong>, og udskift dem.</p>
+      </details>
+      <details id="card-mac-choose">
+        <summary>På Mac gjorde Vælg billede… ingenting</summary>
+        <p>Mac-builds før 23 ignorerede det valgte billede. Opdater Mac-appen, og vælg billedet igen.</p>
       </details>
     </div>
     </section>

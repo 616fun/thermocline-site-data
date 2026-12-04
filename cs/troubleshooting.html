@@ -71,7 +71,7 @@
 <div class="doc-hero" style="--photo:url('../images/wreck-hatch.jpg')">
   <div class="wrap">
     <h1>Řešení potíží</h1>
-    <p>Najděte svůj problém níže. Každý začíná tím, co zkontrolovat nejdřív. Aktualizováno 18. listopadu 2026.</p>
+    <p>Najděte svůj problém níže. Každý začíná tím, co zkontrolovat nejdřív. Aktualizováno 30. listopadu 2026.</p>
   </div>
 </div>
 
@@ -87,6 +87,7 @@
       <li><a href="#numbers">Plyn a SAC</a></li>
       <li><a href="#photos">Fotky</a></li>
       <li><a href="#sites">Lokality a hodinky</a></li>
+      <li><a href="#cards">Kartičky</a></li>
       <li><a href="#send-log">Odeslání zprávy</a></li>
     </ol>
     </details>
@@ -125,7 +126,15 @@
       </details>
       <details id="no-new-dives">
         <summary>„Žádné nové ponory“</summary>
-        <p>Stahují se jen ponory novější než vaše poslední stahování. Pokud jste ponor smazali a chcete ho zpět, zapněte <strong>Stáhnout všechny ponory z počítače</strong> a stáhněte znovu. Ponory, které už v logbooku máte, se přeskočí.</p>
+        <p>Stahují se jen ponory novější než nejnovější ponor z tohoto počítače ve vašem logbooku. Pokud jste smazali starší ponor a chcete ho zpět, zapněte <strong>Stáhnout všechny ponory z počítače</strong> a stáhněte znovu. Ponory, které už v logbooku máte, se přeskočí.</p>
+      </details>
+      <details id="deleted-came-back">
+        <summary>Smazaný ponor se po stažení vrátil</summary>
+        <p>Pokud to byl nejnovější ponor z daného počítače, ve vašem logbooku už není, takže ho další stahování nabídne jako nový. Chcete-li ho vynechat, zrušte jeho zaškrtnutí před <strong>Ponechat</strong>. Bude se nabízet znovu, dokud v logbooku nebude novější ponor z daného počítače.</p>
+      </details>
+      <details id="dive-number">
+        <summary>Vrácený ponor má jiné číslo</summary>
+        <p>Starší ponor dostane nepoužité číslo mezi ponory před ním a po něm. Pokud žádné není, dostane další číslo po vašem nejnovějším ponoru. Číslo ponoru můžete změnit přes <strong>Upravit</strong>.</p>
       </details>
       <details id="download-stopped">
         <summary>Stahování se v půlce zastavilo</summary>
@@ -336,6 +345,28 @@
       <details id="watch-spot-gone">
         <summary>Místo z hodinek zmizelo</summary>
         <p>To je v pořádku. Místo z hodinek zmizí, jakmile ho na iPhonu potvrdíte nebo zahodíte. Potvrzené místo je lokalita ve vašem logbooku a synchronizuje se do vašich ostatních zařízení.</p>
+      </details>
+    </div>
+    </section>
+
+    <section class="faq-group">
+    <h2 id="cards">Kvalifikační kartičky</h2>
+    <div class="faq">
+      <details id="card-misread">
+        <summary>Údaje z kartičky se přečetly špatně, nebo vůbec</summary>
+        <p>Přečtení kartičky je jen návrh: každé doplněné pole je vypsané oranžově, abyste ho mohli zkontrolovat, a kterékoli z nich můžete přepsat. Lesklé, ražené nebo holografické písmo se čte hůř. Foťte přímo zepředu, při rovnoměrném světle bez odlesků, aby kartička vyplnila většinu snímku. Mnoho kartiček má údaje vytištěné na zadní straně, proto přidejte obě strany.</p>
+      </details>
+      <details id="card-agency">
+        <summary>U nové kartičky zůstává Uložit šedé</summary>
+        <p>Kartička potřebuje organizaci. Nová kartička začíná bez ní a text kartičky ji doplní, jen když je na ní název organizace vytištěný. Vyberte ji v poli <strong>Organizace</strong> a pak uložte.</p>
+      </details>
+      <details id="card-duplicate">
+        <summary>Přidal(a) jsem kartičku znovu a jedna kopie zmizela</summary>
+        <p>Dvě kartičky se stejnou organizací, kurzem a číslem kartičky jsou stejná kvalifikace, takže Thermocline ponechá jednu kopii, s fotkami této kopie. Předtím se uloží bod obnovení s názvem <strong>Před sloučením duplicit</strong> (<span class="path">Profil → Vaše data → Body obnovení</span> na iPhonu, <span class="path">Nastavení → Body obnovení</span> na Macu). Chcete-li změnit fotky kartičky, otevřete ji, zvolte <strong>Upravit</strong> a nahraďte je.</p>
+      </details>
+      <details id="card-mac-choose">
+        <summary>Na Macu Vybrat obrázek… nic neudělalo</summary>
+        <p>Buildy pro Mac starší než 23 vybraný obrázek ignorovaly. Aktualizujte aplikaci na Macu a vyberte obrázek znovu.</p>
       </details>
     </div>
     </section>

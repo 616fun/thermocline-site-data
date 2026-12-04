@@ -70,7 +70,7 @@
 <div class="doc-hero">
   <div class="wrap">
     <h1>Guide</h1>
-    <p>How to use Thermocline on iPhone, iPad and Mac, task by task. Written for the beta; menus can still change between builds. Updated 25 November 2026.</p>
+    <p>How to use Thermocline on iPhone, iPad and Mac, task by task. Written for the beta; menus can still change between builds. Updated 30 November 2026.</p>
   </div>
 </div>
 
@@ -103,6 +103,7 @@
         <li><a href="#gear">Gear and tanks</a></li>
         <li><a href="#merge">Merge and join dives</a></li>
         <li><a href="#photos">Photos and video</a></li>
+        <li><a href="#cards">Certification cards</a></li>
         <li><a href="#summary">Summary and breathing</a></li>
         <li><a href="#sync">Sync with iCloud</a></li>
         <li><a href="#data">Export and restore points</a></li>
@@ -220,19 +221,19 @@
     <h2 id="download">Download dives from your computer</h2>
     <div class="with-shot">
       <div class="body">
-    <p>Put the dive computer in its Bluetooth mode first. On a Shearwater: <span class="path">Menu → Bluetooth</span>. It stays there about two minutes. Only dives newer than your last download are fetched.</p>
+    <p>Put the dive computer in its Bluetooth mode first. On a Shearwater: <span class="path">Menu → Bluetooth</span>. It stays there about two minutes. Only dives newer than the newest one from this computer in your logbook are downloaded, so a newest dive you deleted comes back.</p>
     <table class="how">
       <colgroup><col class="act"><col class="ios"><col class="mac"></colgroup>
       <thead><tr><th scope="col"><span class="sr">Task</span></th><th scope="col" class="ios">iPhone and iPad</th><th scope="col" class="mac">Mac</th></tr></thead>
       <tbody>
         <tr><th scope="row">Open</th><td class="ios" data-label="iPhone and iPad"><span class="path">Logbook → Download Dives</span></td><td class="mac" data-label="Mac"><span class="path">File → Download from Dive Computer…</span> (⇧⌘D)</td></tr>
         <tr><th scope="row">Connect</th><td class="ios" data-label="iPhone and iPad">Bluetooth. Pick your computer under <strong>Nearby</strong>; the first time, type the PIN shown on its screen.</td><td class="mac" data-label="Mac">Choose <strong>Bluetooth</strong> or <strong>USB Cable</strong>. For a cable, pick your computer's model and its port, and follow <strong>Before you start</strong>.</td></tr>
-        <tr><th scope="row">Finish</th><td class="ios" data-label="iPhone and iPad">Untick any dive you don't want, then <strong>Keep</strong>. Unticked dives stay on the computer and are offered again next time.</td><td class="mac" data-label="Mac"><strong>Download</strong>.</td></tr>
+        <tr><th scope="row">Finish</th><td class="ios" data-label="iPhone and iPad">Untick any dive you don't want, then <strong>Keep</strong>. Unticked dives stay on the computer and are offered again next time.</td><td class="mac" data-label="Mac"><strong>Download</strong>, then untick any dive you don't want and choose <strong>Keep</strong>. Unticked dives are offered again next time.</td></tr>
       </tbody>
     </table>
     <p><strong>The clock question.</strong> The first download from each computer asks <strong>What zone is the computer's clock set to?</strong> Most computers record local time with no time zone, so this keeps your dive times right when you travel. The answer is remembered for that computer.</p>
     <p>After choosing dives, you can step through them one by one to set the site and gases, or <strong>Finish later</strong>: they wait in <a href="#confirm">To confirm</a>.</p>
-    <p><strong>Deleted a dive and want it back?</strong> Turn on <strong>Download every dive on the computer</strong>. It takes longer; dives already in your logbook are skipped.</p>
+    <p><strong>Deleted an older dive and want it back?</strong> Turn on <strong>Download every dive on the computer</strong>. It takes longer; dives already in your logbook are skipped. The dive gets its old number back when no other dive has it. A newest dive you deleted comes back on a normal download.</p>
       </div>
       <div class="shots">
       <figure class="shot"><a href="images/guide/ios-download.jpg"><picture><source srcset="images/guide/ios-download.avif" type="image/avif"><img src="images/guide/ios-download.jpg" width="600" height="1304" loading="lazy" alt="The iPhone download screen: the clock zone question for a Perdix 2, three new dives ticked, and a Keep 3 dives button."></picture></a><figcaption>Downloading on iPhone: the clock question, the new dives, then Keep.</figcaption></figure>
@@ -291,6 +292,7 @@
       <li><strong>Rebreathers:</strong> from any computer or file that records them, the ppO₂ strip shows the setpoint with the voted ppO₂ (and each cell, where recorded), and the readout gives the setpoint at that moment. A switch from the diluent to any other gas is labelled as a bailout.</li>
       <li><strong>Gas use:</strong> tap or click <strong>How?</strong> next to the SAC figure to see every input: the cylinder, its water capacity, pressures, temperature and the real-gas correction.</li>
       <li><strong>Editing:</strong> edit any dive. A correction keeps the computer's original reading.</li>
+      <li><strong>Buddies:</strong> add or remove them in <strong>Edit</strong>. On the dive they show as links to every dive with that buddy.</li>
       <li><strong>Weight:</strong> the first tap on + sets <strong>No weight</strong>, for a dive with none worn. Tap − from there to clear it.</li>
       <li><strong>Links in notes:</strong> web links in a dive's notes can be tapped or clicked. When you've finished typing, tap <strong>Done</strong> above the keyboard: the links then show, and a YouTube or Vimeo link gets an <strong>Add … to video links</strong> button below the notes. To type in the notes again, choose <strong>Edit notes</strong>.</li>
     </ul>
@@ -372,6 +374,7 @@
       <tbody>
         <tr><th scope="row">Do it yourself</th><td class="ios" data-label="iPhone and iPad">Tap <strong>Select</strong>, choose two dives, then <strong>Merge</strong> or <strong>Join</strong>.</td><td class="mac" data-label="Mac">Select two dives and right-click: <strong>Merge These Dives…</strong> or <strong>Join These Dives…</strong></td></tr>
         <tr><th scope="row">Changed your mind</th><td class="both" colspan="2"><strong>Undo</strong> straight away, or <strong>Separate these dives</strong> on the dive at any time.</td></tr>
+        <tr><th scope="row">Delete a merged dive</th><td class="both" colspan="2">You're asked what to delete: the dive and all its recordings, or only one computer's recording. Deleting one recording keeps the dive and everything logged on it.</td></tr>
       </tbody>
     </table>
 
@@ -382,6 +385,23 @@
       <li><strong>Video links:</strong> paste a YouTube or Vimeo link under a dive's photos. Only the link is kept. A link already in the notes can be added from there (see <a href="#dive">Read a dive</a>).</li>
       <li><strong>The same video on several dives:</strong> select the dives (on iPhone, tap Select first), choose <strong>Edit … Dives…</strong>, and add the link under <strong>Video links</strong>. It's added to every selected dive, and links they already have are kept.</li>
     </ul>
+
+    <h2 id="cards">Certification cards</h2>
+    <ul>
+      <li>Keep each certification with a photo of the card's front and back, ready to show at a dive shop.</li>
+      <li>Thermocline reads the card's text on your device and fills in empty fields: agency, course, card number, date, instructor and instructor number. Fields it filled are listed in orange at the top of the card. Check them before you save; you can type over any of them.</li>
+      <li>Many cards print the details on the back, so add both sides.</li>
+      <li>A new card starts with no agency. The card's text fills it in, or you choose it; <strong>Save</strong> waits until there is one.</li>
+    </ul>
+    <table class="how">
+      <colgroup><col class="act"><col class="ios"><col class="mac"></colgroup>
+      <thead><tr><th scope="col"><span class="sr">Task</span></th><th scope="col" class="ios">iPhone and iPad</th><th scope="col" class="mac">Mac</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Add a card</th><td class="ios" data-label="iPhone and iPad"><span class="path">Profile → Cards</span>, then <strong>Add certification</strong> at the top of the list.</td><td class="mac" data-label="Mac"><span class="path">Go → Cards</span> (⌘7), then <strong>Add Card</strong> (+ in the toolbar).</td></tr>
+        <tr><th scope="row">Add its photos</th><td class="ios" data-label="iPhone and iPad"><strong>Scan card</strong> uses the camera: it finds the card and straightens it without changing its colours. Or <strong>Choose photo</strong> from your library.</td><td class="mac" data-label="Mac"><strong>Choose Image…</strong> under Front or Back. Pick an image file, or a photo from <strong>Photos</strong> under Media in the panel's sidebar.</td></tr>
+        <tr><th scope="row">Show it</th><td class="ios" data-label="iPhone and iPad">Tap a card to see its front and back. <span class="path">Profile → Show my cards</span> opens them all large.</td><td class="mac" data-label="Mac">Select a card to see its details and photos.</td></tr>
+      </tbody>
+    </table>
 
     <h2 id="summary">Summary and breathing</h2>
     <div class="with-shot">

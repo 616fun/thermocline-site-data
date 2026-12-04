@@ -71,7 +71,7 @@
 <div class="doc-hero" style="--photo:url('../images/wreck-hatch.jpg')">
   <div class="wrap">
     <h1>Solución de problemas</h1>
-    <p>Busca tu problema abajo. Cada uno empieza por lo más rápido que hay que revisar. Actualizada el 18 de noviembre de 2026.</p>
+    <p>Busca tu problema abajo. Cada uno empieza por lo más rápido que hay que revisar. Actualizada el 30 de noviembre de 2026.</p>
   </div>
 </div>
 
@@ -87,6 +87,7 @@
       <li><a href="#numbers">Gas y SAC</a></li>
       <li><a href="#photos">Fotos</a></li>
       <li><a href="#sites">Sitios y el Watch</a></li>
+      <li><a href="#cards">Tarjetas</a></li>
       <li><a href="#send-log">Enviar un informe</a></li>
     </ol>
     </details>
@@ -125,7 +126,15 @@
       </details>
       <details id="no-new-dives">
         <summary>«No hay inmersiones nuevas»</summary>
-        <p>Solo se traen las inmersiones más nuevas que tu última descarga. Si eliminaste una inmersión y la quieres de vuelta, activa <strong>Descargar todas las inmersiones de la computadora</strong> y vuelve a descargar. Las inmersiones que ya están en tu bitácora se omiten.</p>
+        <p>Solo se descargan las inmersiones más nuevas que la más reciente de esta computadora en tu bitácora. Si eliminaste una inmersión más antigua y la quieres de vuelta, activa <strong>Descargar todas las inmersiones de la computadora</strong> y vuelve a descargar. Las inmersiones que ya están en tu bitácora se omiten.</p>
+      </details>
+      <details id="deleted-came-back">
+        <summary>Una inmersión que eliminé volvió después de una descarga</summary>
+        <p>Si era la inmersión más reciente de esa computadora, ya no está en tu bitácora, así que la siguiente descarga la ofrece como nueva. Para dejarla fuera, desmárcala antes de <strong>Conservar</strong>. Se sigue ofreciendo hasta que haya en tu bitácora una inmersión más nueva de esa computadora.</p>
+      </details>
+      <details id="dive-number">
+        <summary>Una inmersión que recuperé tiene otro número</summary>
+        <p>Una inmersión más antigua toma el número libre entre la inmersión anterior y la siguiente. Si no hay ninguno, recibe el número siguiente a tu inmersión más reciente. Puedes cambiar el número de una inmersión en <strong>Editar</strong>.</p>
       </details>
       <details id="download-stopped">
         <summary>La descarga se detuvo a medias</summary>
@@ -336,6 +345,28 @@
       <details id="watch-spot-gone">
         <summary>Un lugar desapareció del reloj</summary>
         <p>Es lo esperado. Un lugar sale del reloj una vez que se confirma o se descarta en el iPhone. Un lugar confirmado es un sitio en tu bitácora y se sincroniza con tus otros dispositivos.</p>
+      </details>
+    </div>
+    </section>
+
+    <section class="faq-group">
+    <h2 id="cards">Tarjetas de certificación</h2>
+    <div class="faq">
+      <details id="card-misread">
+        <summary>Los datos de una tarjeta se leyeron mal, o no se leyeron</summary>
+        <p>Leer una tarjeta es una sugerencia: cada campo que completó aparece en naranja para que lo revises, y puedes escribir encima de cualquiera. Las letras brillantes, en relieve u holográficas se leen con menos fiabilidad. Toma la foto de frente, con luz pareja y sin reflejos, con la tarjeta ocupando casi toda la imagen. Muchas tarjetas imprimen los datos en el reverso, así que agrega los dos lados.</p>
+      </details>
+      <details id="card-agency">
+        <summary>Guardar sigue en gris en una tarjeta nueva</summary>
+        <p>Una tarjeta necesita una agencia. Una tarjeta nueva empieza sin ninguna, y el texto de la tarjeta la completa solo cuando el nombre de la agencia está impreso. Elígela en <strong>Agencia</strong> y luego guarda.</p>
+      </details>
+      <details id="card-duplicate">
+        <summary>Agregué una tarjeta otra vez y una copia desapareció</summary>
+        <p>Dos tarjetas con la misma agencia, curso y número de tarjeta son la misma certificación, así que Thermocline conserva una copia, con las fotos de esa copia. Antes se guarda un punto de restauración llamado <strong>Antes de fusionar duplicados</strong> (<span class="path">Perfil → Tus datos → Puntos de restauración</span> en el iPhone, <span class="path">Configuración → Puntos de restauración</span> en la Mac). Para cambiar las fotos de una tarjeta, ábrela, elige <strong>Editar</strong> y reemplázalas.</p>
+      </details>
+      <details id="card-mac-choose">
+        <summary>En la Mac, «Elegir imagen…» no hacía nada</summary>
+        <p>Las builds de Mac anteriores a la 23 ignoraban la imagen elegida. Actualiza la app de Mac y vuelve a elegirla.</p>
       </details>
     </div>
     </section>

@@ -70,7 +70,7 @@
 <div class="doc-hero" style="--photo:url('images/wreck-hatch.jpg')">
   <div class="wrap">
     <h1>Troubleshooting</h1>
-    <p>Find your problem below. Each one starts with the quickest thing to check. Updated 18 November 2026.</p>
+    <p>Find your problem below. Each one starts with the quickest thing to check. Updated 30 November 2026.</p>
   </div>
 </div>
 
@@ -86,6 +86,7 @@
       <li><a href="#numbers">Gas and SAC</a></li>
       <li><a href="#photos">Photos</a></li>
       <li><a href="#sites">Sites and the Watch</a></li>
+      <li><a href="#cards">Cards</a></li>
       <li><a href="#send-log">Send a report</a></li>
     </ol>
     </details>
@@ -124,7 +125,15 @@
       </details>
       <details id="no-new-dives">
         <summary>"No new dives"</summary>
-        <p>Only dives newer than your last download are fetched. If you deleted a dive and want it back, turn on <strong>Download every dive on the computer</strong> and download again. Dives already in your logbook are skipped.</p>
+        <p>Only dives newer than the newest one from this computer in your logbook are downloaded. If you deleted an older dive and want it back, turn on <strong>Download every dive on the computer</strong> and download again. Dives already in your logbook are skipped.</p>
+      </details>
+      <details id="deleted-came-back">
+        <summary>A dive I deleted came back after a download</summary>
+        <p>If it was the newest dive from that computer, it's no longer in your logbook, so the next download offers it as new. To leave it out, untick it before <strong>Keep</strong>. It's offered again until a newer dive from that computer is in your logbook.</p>
+      </details>
+      <details id="dive-number">
+        <summary>A dive I brought back has a different number</summary>
+        <p>An older dive takes the unused number between the dives before and after it. If there is none, it gets the next number after your newest dive. You can change a dive's number in <strong>Edit</strong>.</p>
       </details>
       <details id="download-stopped">
         <summary>The download stopped part way</summary>
@@ -335,6 +344,28 @@
       <details id="watch-spot-gone">
         <summary>A spot disappeared from the watch</summary>
         <p>That's expected. A spot leaves the watch once it's confirmed or discarded on the iPhone. A confirmed spot is a site in your logbook and syncs to your other devices.</p>
+      </details>
+    </div>
+    </section>
+
+    <section class="faq-group">
+    <h2 id="cards">Certification cards</h2>
+    <div class="faq">
+      <details id="card-misread">
+        <summary>A card's details were read wrong, or not at all</summary>
+        <p>Reading a card is a suggestion: every field it filled is listed in orange so you can check it, and you can type over any of them. Shiny, raised or holographic lettering reads less reliably. Take the photo straight on, in even light without glare, with the card filling most of the picture. Many cards print the details on the back, so add both sides.</p>
+      </details>
+      <details id="card-agency">
+        <summary>Save stays grey on a new card</summary>
+        <p>A card needs an agency. A new card starts with none, and the card's text fills it in only when the agency's name is printed. Choose it under <strong>Agency</strong>, then save.</p>
+      </details>
+      <details id="card-duplicate">
+        <summary>I added a card again and one copy disappeared</summary>
+        <p>Two cards with the same agency, course and card number are the same certification, so Thermocline keeps one copy, with that copy's photos. A restore point named <strong>Before merging duplicates</strong> is saved first (<span class="path">Profile → Your data → Restore points</span> on iPhone, <span class="path">Settings → Restore Points</span> on the Mac). To change a card's photos, open the card, choose <strong>Edit</strong> and replace them.</p>
+      </details>
+      <details id="card-mac-choose">
+        <summary>On the Mac, Choose Image… did nothing</summary>
+        <p>Mac builds before 23 ignored the chosen image. Update the Mac app and choose it again.</p>
       </details>
     </div>
     </section>

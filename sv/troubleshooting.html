@@ -71,7 +71,7 @@
 <div class="doc-hero" style="--photo:url('../images/wreck-hatch.jpg')">
   <div class="wrap">
     <h1>Felsökning</h1>
-    <p>Hitta ditt problem nedan. Varje problem börjar med det snabbaste att kontrollera. Uppdaterad 18 november 2026.</p>
+    <p>Hitta ditt problem nedan. Varje problem börjar med det snabbaste att kontrollera. Uppdaterad 30 november 2026.</p>
   </div>
 </div>
 
@@ -87,6 +87,7 @@
       <li><a href="#numbers">Gas och SAC</a></li>
       <li><a href="#photos">Foton</a></li>
       <li><a href="#sites">Platser och klockan</a></li>
+      <li><a href="#cards">Kort</a></li>
       <li><a href="#send-log">Skicka en rapport</a></li>
     </ol>
     </details>
@@ -125,7 +126,15 @@
       </details>
       <details id="no-new-dives">
         <summary>”Inga nya dyk”</summary>
-        <p>Bara dyk som är nyare än din senaste hämtning hämtas. Om du har raderat ett dyk och vill ha tillbaka det slår du på <strong>Hämta alla dyk på datorn</strong> och hämtar igen. Dyk som redan finns i din loggbok hoppas över.</p>
+        <p>Bara dyk som är nyare än det senaste dyket från den här datorn i din loggbok hämtas. Om du har raderat ett äldre dyk och vill ha tillbaka det slår du på <strong>Hämta alla dyk på datorn</strong> och hämtar igen. Dyk som redan finns i din loggbok hoppas över.</p>
+      </details>
+      <details id="deleted-came-back">
+        <summary>Ett dyk som jag raderade kom tillbaka efter en hämtning</summary>
+        <p>Om det var det senaste dyket från den datorn finns det inte längre i din loggbok, så nästa hämtning erbjuder det som nytt. Om du vill utelämna det avmarkerar du det innan du väljer <strong>Behåll</strong>. Det erbjuds igen tills ett nyare dyk från den datorn finns i din loggbok.</p>
+      </details>
+      <details id="dive-number">
+        <summary>Ett dyk som jag fick tillbaka har ett annat nummer</summary>
+        <p>Ett äldre dyk får det lediga numret mellan dyken före och efter det. Finns inget sådant får det nästa nummer efter ditt senaste dyk. Du kan ändra ett dyks nummer i <strong>Redigera</strong>.</p>
       </details>
       <details id="download-stopped">
         <summary>Hämtningen stannade halvvägs</summary>
@@ -336,6 +345,28 @@
       <details id="watch-spot-gone">
         <summary>En punkt försvann från klockan</summary>
         <p>Det är väntat. En punkt lämnar klockan när den har bekräftats eller slängts på din iPhone. En bekräftad punkt är en plats i din loggbok och synkas till dina andra enheter.</p>
+      </details>
+    </div>
+    </section>
+
+    <section class="faq-group">
+    <h2 id="cards">Certifikatkort</h2>
+    <div class="faq">
+      <details id="card-misread">
+        <summary>Ett korts uppgifter lästes fel, eller inte alls</summary>
+        <p>Kortläsningen är ett förslag: varje fält den fyllde i listas i orange så att du kan kontrollera det, och du kan skriva över vilket som helst av dem. Blank, upphöjd eller holografisk text läses mindre tillförlitligt. Ta fotot rakt framifrån, i jämnt ljus utan reflexer, med kortet över större delen av bilden. Många kort har uppgifterna på baksidan, så lägg till båda sidorna.</p>
+      </details>
+      <details id="card-agency">
+        <summary>Spara förblir grått på ett nytt kort</summary>
+        <p>Ett kort behöver en organisation. Ett nytt kort börjar utan, och kortets text fyller bara i den när organisationens namn är tryckt på kortet. Välj den under <strong>Organisation</strong> och spara sedan.</p>
+      </details>
+      <details id="card-duplicate">
+        <summary>Jag lade till ett kort igen och en kopia försvann</summary>
+        <p>Två kort med samma organisation, kurs och kortnummer är samma certifikat, så Thermocline behåller en kopia, med den kopians foton. En återställningspunkt med namnet <strong>Före sammanslagning av dubbletter</strong> sparas först (<span class="path">Profil → Dina data → Återställningspunkter</span> på iPhone, <span class="path">Inställningar → Återställningspunkter</span> på Mac). Om du vill byta ett korts foton öppnar du kortet, väljer <strong>Redigera</strong> och byter ut dem.</p>
+      </details>
+      <details id="card-mac-choose">
+        <summary>På Mac gjorde Välj bild… ingenting</summary>
+        <p>Mac-versioner före 23 ignorerade den valda bilden. Uppdatera Mac-appen och välj bilden igen.</p>
       </details>
     </div>
     </section>

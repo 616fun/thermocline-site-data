@@ -69,7 +69,7 @@
 <div class="doc-hero" style="--photo:url('../images/wreck-hatch.jpg')">
   <div class="wrap">
     <h1>问题排查</h1>
-    <p>在下方找到你的问题。每一项都从最快的检查方法开始。更新于 2026年11月18日。</p>
+    <p>在下方找到你的问题。每一项都从最快的检查方法开始。更新于 2026年11月30日。</p>
   </div>
 </div>
 
@@ -85,6 +85,7 @@
       <li><a href="#numbers">气体和 SAC</a></li>
       <li><a href="#photos">照片</a></li>
       <li><a href="#sites">潜点和手表</a></li>
+      <li><a href="#cards">卡片</a></li>
       <li><a href="#send-log">发送报告</a></li>
     </ol>
     </details>
@@ -123,7 +124,15 @@
       </details>
       <details id="no-new-dives">
         <summary>“没有新潜水”</summary>
-        <p>只会获取比你上次下载更新的潜水。如果你删除了一次潜水并想找回来，请打开<strong>下载潜水电脑上的所有潜水</strong>，然后再次下载。已在你潜水日志中的潜水会被跳过。</p>
+        <p>只会下载比你潜水日志中来自这台潜水电脑的最新一次潜水更新的潜水。如果你删除了一次较早的潜水并想找回来，请打开<strong>下载潜水电脑上的所有潜水</strong>，然后再次下载。已在你潜水日志中的潜水会被跳过。</p>
+      </details>
+      <details id="deleted-came-back">
+        <summary>我删除的潜水在下载后又回来了</summary>
+        <p>如果它是那台潜水电脑的最新一次潜水，它已不在你的潜水日志中，所以下一次下载会把它作为新潜水提供。要不保留它，请在选择<strong>保留</strong>之前取消勾选。在你的潜水日志中有那台潜水电脑更新的潜水之前，它会一直被提供。</p>
+      </details>
+      <details id="dive-number">
+        <summary>我找回的潜水编号变了</summary>
+        <p>较早的潜水会使用它前后两次潜水之间未被使用的编号。如果没有这样的编号，它会得到你最新一次潜水之后的下一个编号。你可以在<strong>编辑</strong>中更改潜水的编号。</p>
       </details>
       <details id="download-stopped">
         <summary>下载中途停止</summary>
@@ -334,6 +343,28 @@
       <details id="watch-spot-gone">
         <summary>一个位置从手表上消失了</summary>
         <p>这是正常的。位置在 iPhone 上被确认或放弃后，就会从手表上移除。已确认的位置会成为你潜水日志中的一个潜点，并同步到你的其他设备。</p>
+      </details>
+    </div>
+    </section>
+
+    <section class="faq-group">
+    <h2 id="cards">潜水证书卡</h2>
+    <div class="faq">
+      <details id="card-misread">
+        <summary>卡片信息读错了，或没有读取到</summary>
+        <p>读取卡片只是建议：它填写的每个字段都以橙色列出，方便你核对，你也可以改写其中任何一项。反光、凸起或全息的文字较难读取。请正对卡片拍摄，光线均匀、没有反光，并让卡片占据画面的大部分。许多卡片把详细信息印在背面，所以请添加两面。</p>
+      </details>
+      <details id="card-agency">
+        <summary>新卡片上的“保存”一直是灰色的</summary>
+        <p>卡片需要一个机构。新卡片开始时没有机构，只有印有机构名称时，卡片上的文字才会填写它。请在<strong>机构</strong>下选择，然后保存。</p>
+      </details>
+      <details id="card-duplicate">
+        <summary>我又添加了一次卡片，其中一份不见了</summary>
+        <p>机构、课程和卡号都相同的两张卡片是同一个证书，因此 Thermocline 只保留一份，并保留那一份的照片。在此之前会先存储一个名为<strong>合并重复项之前</strong>的恢复点（iPhone 上为<span class="path">资料 → 你的数据 → 恢复点</span>，Mac 上为<span class="path">设置 → 恢复点</span>）。要更改卡片的照片，请打开卡片，选择<strong>编辑</strong>并替换照片。</p>
+      </details>
+      <details id="card-mac-choose">
+        <summary>在 Mac 上，“选取图像…”没有反应</summary>
+        <p>版本 23 之前的 Mac App 会忽略所选的图像。请更新 Mac App，然后再次选取。</p>
       </details>
     </div>
     </section>

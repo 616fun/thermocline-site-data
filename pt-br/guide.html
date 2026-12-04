@@ -71,7 +71,7 @@
 <div class="doc-hero">
   <div class="wrap">
     <h1>Guia</h1>
-    <p>Como usar o Thermocline no iPhone, iPad e Mac, tarefa por tarefa. Escrito para o beta; os menus ainda podem mudar entre builds. Atualizado em 25 de novembro de 2026.</p>
+    <p>Como usar o Thermocline no iPhone, iPad e Mac, tarefa por tarefa. Escrito para o beta; os menus ainda podem mudar entre builds. Atualizado em 30 de novembro de 2026.</p>
   </div>
 </div>
 
@@ -104,6 +104,7 @@
         <li><a href="#gear">Equipamento e cilindros</a></li>
         <li><a href="#merge">Mesclar e juntar mergulhos</a></li>
         <li><a href="#photos">Fotos e vídeo</a></li>
+        <li><a href="#cards">Carteirinhas de certificação</a></li>
         <li><a href="#summary">Resumo e consumo de gás</a></li>
         <li><a href="#sync">Sincronizar com o iCloud</a></li>
         <li><a href="#data">Exportação e pontos de restauração</a></li>
@@ -173,7 +174,7 @@
       <tbody>
         <tr><th scope="row">Importar um arquivo</th><td class="ios" data-label="iPhone e iPad"><span class="path">Perfil → Seus dados → Importar um arquivo de logbook</span> e escolha o arquivo no iCloud Drive ou em Arquivos.</td><td class="mac" data-label="Mac">O comando de importação do menu Arquivo (⇧⌘I).</td></tr>
         <tr><th scope="row">Arquivos .fit da Garmin</th><td class="ios" data-label="iPhone e iPad">Selecione vários de uma vez.</td><td class="mac" data-label="Mac">Selecione vários, ou uma pasta inteira.</td></tr>
-        <tr><th scope="row">A pasta do MacDive, com fotos</th><td class="none ios" data-label="iPhone e iPad">Só no Mac. Traga as fotos depois com o app para Mac.</td><td class="mac" data-label="Mac"><span class="path">Arquivo → Importar do MacDive…</span> e escolha a pasta do MacDive: mergulhos, fotos de mergulho e fotos de carteiras. Os arquivos do MacDive não são alterados.</td></tr>
+        <tr><th scope="row">A pasta do MacDive, com fotos</th><td class="none ios" data-label="iPhone e iPad">Só no Mac. Traga as fotos depois com o app para Mac.</td><td class="mac" data-label="Mac"><span class="path">Arquivo → Importar do MacDive…</span> e escolha a pasta do MacDive: mergulhos, fotos de mergulho e fotos de carteirinhas. Os arquivos do MacDive não são alterados.</td></tr>
         <tr><th scope="row">Escolher os mergulhos</th><td class="both" colspan="2">Desmarque os que não quiser e toque em <strong>Importar</strong>.</td></tr>
         <tr><th scope="row">Desfazer uma importação</th><td class="ios" data-label="iPhone e iPad">O ponto de restauração <strong>Antes de uma importação</strong>, criado antes de qualquer importação de mais de um mergulho.</td><td class="mac" data-label="Mac"><strong>Desfazer Importação…</strong> no relatório de importação, ou o mesmo ponto de restauração.</td></tr>
       </tbody>
@@ -191,7 +192,7 @@
         <tr><th scope="row">NDL e ppO₂ do computador ao longo do mergulho</th><td data-label="MacDive XML">Sim</td><td data-label="MacDive UDDF">Não</td><td data-label="Pasta do MacDive">Sim, exceto esses mergulhos criptografados</td></tr>
         <tr><th scope="row">CNS do computador</th><td data-label="MacDive XML">Sim</td><td data-label="MacDive UDDF">Não</td><td data-label="Pasta do MacDive">Sim</td></tr>
         <tr><th scope="row">Equipamento, etiquetas e tipos de mergulho</th><td data-label="MacDive XML">Sim</td><td data-label="MacDive UDDF">Não</td><td data-label="Pasta do MacDive">Sim</td></tr>
-        <tr><th scope="row">Fotos de mergulho e de carteiras</th><td data-label="MacDive XML">Não</td><td data-label="MacDive UDDF">Não</td><td data-label="Pasta do MacDive">Sim</td></tr>
+        <tr><th scope="row">Fotos de mergulho e de carteirinhas</th><td data-label="MacDive XML">Não</td><td data-label="MacDive UDDF">Não</td><td data-label="Pasta do MacDive">Sim</td></tr>
       </tbody>
     </table>
     <table class="how">
@@ -221,19 +222,19 @@
     <h2 id="download">Baixar mergulhos do seu computador</h2>
     <div class="with-shot">
       <div class="body">
-    <p>Primeiro coloque o computador de mergulho no modo Bluetooth. Num Shearwater: <span class="path">Menu → Bluetooth</span>. Ele fica nesse modo por cerca de dois minutos. Só são buscados os mergulhos mais novos que o seu último download.</p>
+    <p>Primeiro coloque o computador de mergulho no modo Bluetooth. Num Shearwater: <span class="path">Menu → Bluetooth</span>. Ele fica nesse modo por cerca de dois minutos. Só são baixados os mergulhos mais novos que o mais recente deste computador no seu logbook. Por isso, se você apagou o mergulho mais recente, ele volta.</p>
     <table class="how">
       <colgroup><col class="act"><col class="ios"><col class="mac"></colgroup>
       <thead><tr><th scope="col"><span class="sr">Tarefa</span></th><th scope="col" class="ios">iPhone e iPad</th><th scope="col" class="mac">Mac</th></tr></thead>
       <tbody>
         <tr><th scope="row">Abrir</th><td class="ios" data-label="iPhone e iPad"><span class="path">Logbook → Baixar Mergulhos</span></td><td class="mac" data-label="Mac"><span class="path">Arquivo → Baixar do Computador de Mergulho…</span> (⇧⌘D)</td></tr>
         <tr><th scope="row">Conectar</th><td class="ios" data-label="iPhone e iPad">Bluetooth. Escolha seu computador em <strong>Próximos</strong>; na primeira vez, digite o PIN mostrado na tela dele.</td><td class="mac" data-label="Mac">Escolha <strong>Bluetooth</strong> ou <strong>Cabo USB</strong>. Para um cabo, escolha o modelo do seu computador e a porta, e siga <strong>Antes de começar</strong>.</td></tr>
-        <tr><th scope="row">Concluir</th><td class="ios" data-label="iPhone e iPad">Desmarque os mergulhos que não quiser e toque em <strong>Manter</strong>. Mergulhos desmarcados ficam no computador e são oferecidos de novo na próxima vez.</td><td class="mac" data-label="Mac"><strong>Baixar</strong>.</td></tr>
+        <tr><th scope="row">Concluir</th><td class="ios" data-label="iPhone e iPad">Desmarque os mergulhos que não quiser e toque em <strong>Manter</strong>. Mergulhos desmarcados ficam no computador e são oferecidos de novo na próxima vez.</td><td class="mac" data-label="Mac"><strong>Baixar</strong>, depois desmarque os mergulhos que não quiser e escolha <strong>Manter</strong>. Mergulhos desmarcados são oferecidos de novo na próxima vez.</td></tr>
       </tbody>
     </table>
     <p><strong>A pergunta do relógio.</strong> O primeiro download de cada computador pergunta <strong>Em que fuso está o relógio do computador?</strong> A maioria dos computadores registra a hora local sem fuso horário, então isso mantém os horários dos seus mergulhos certos quando você viaja. A resposta fica lembrada para aquele computador.</p>
     <p>Depois de escolher os mergulhos, você pode passar por eles um a um para definir o ponto e os gases, ou tocar em <strong>Terminar depois</strong>: eles aguardam em <a href="#confirm">A confirmar</a>.</p>
-    <p><strong>Apagou um mergulho e quer de volta?</strong> Ative <strong>Baixar todos os mergulhos do computador</strong>. Demora mais; mergulhos que já estão no seu logbook são ignorados.</p>
+    <p><strong>Apagou um mergulho mais antigo e quer de volta?</strong> Ative <strong>Baixar todos os mergulhos do computador</strong>. Demora mais; mergulhos que já estão no seu logbook são ignorados. O mergulho recebe o número antigo de volta quando nenhum outro mergulho está com ele. Se você apagou o mergulho mais recente, ele volta num download normal.</p>
       </div>
       <div class="shots">
       <figure class="shot"><a href="../images/guide/pt-br/ios-download.jpg"><picture><source srcset="../images/guide/pt-br/ios-download.avif" type="image/avif"><img src="../images/guide/pt-br/ios-download.jpg" width="600" height="1304" loading="lazy" alt="A tela de download no iPhone: a pergunta sobre o fuso do relógio de um Perdix 2, três mergulhos novos marcados e um botão Manter 3 mergulhos."></picture></a><figcaption>Download no iPhone: a pergunta do relógio, os mergulhos novos e depois Manter.</figcaption></figure>
@@ -292,6 +293,7 @@
       <li><strong>Rebreathers:</strong> de qualquer computador ou arquivo que os registre, a faixa de ppO₂ mostra o setpoint com o ppO₂ votado (e cada célula, quando registrada), e a leitura dá o setpoint naquele momento. Uma troca do diluente para qualquer outro gás é marcada como bailout.</li>
       <li><strong>Consumo de gás:</strong> toque ou clique em <strong>Como?</strong> ao lado do número do SAC para ver cada dado: o cilindro, o volume hidráulico, as pressões, a temperatura e a correção de gás real.</li>
       <li><strong>Edição:</strong> edite qualquer mergulho. Uma correção mantém a leitura original do computador.</li>
+      <li><strong>Duplas:</strong> adicione ou remova em <strong>Editar</strong>. No mergulho, elas aparecem como links para todos os mergulhos com aquela dupla.</li>
       <li><strong>Lastro:</strong> o primeiro toque em + define <strong>Sem lastro</strong>, para um mergulho sem lastro nenhum. Toque em − a partir daí para limpar.</li>
       <li><strong>Links nas notas:</strong> links da web nas notas de um mergulho podem ser tocados ou clicados. Quando terminar de digitar, toque em <strong>OK</strong> acima do teclado: os links aparecem, e um link do YouTube ou do Vimeo ganha um botão <strong>Adicionar … aos links de vídeo</strong> abaixo das notas. Para digitar nas notas de novo, escolha <strong>Editar notas</strong>.</li>
     </ul>
@@ -373,6 +375,7 @@
       <tbody>
         <tr><th scope="row">Fazer você mesmo</th><td class="ios" data-label="iPhone e iPad">Toque em <strong>Selecionar</strong>, escolha dois mergulhos e depois <strong>Mesclar</strong> ou <strong>Juntar</strong>.</td><td class="mac" data-label="Mac">Selecione dois mergulhos e clique com o botão direito: <strong>Mesclar Estes Mergulhos…</strong> ou <strong>Juntar Estes Mergulhos…</strong></td></tr>
         <tr><th scope="row">Mudou de ideia</th><td class="both" colspan="2"><strong>Desfazer</strong> logo em seguida, ou <strong>Separar estes mergulhos</strong> no mergulho a qualquer momento.</td></tr>
+        <tr><th scope="row">Apagar um mergulho mesclado</th><td class="both" colspan="2">O Thermocline pergunta o que apagar: o mergulho e todas as gravações, ou só a gravação de um computador. Apagar uma gravação mantém o mergulho e tudo o que foi registrado nele.</td></tr>
       </tbody>
     </table>
 
@@ -383,6 +386,23 @@
       <li><strong>Links de vídeo:</strong> cole um link do YouTube ou do Vimeo abaixo das fotos de um mergulho. Só o link é guardado. Um link que já está nas notas pode ser adicionado a partir delas (veja <a href="#dive">Ler um mergulho</a>).</li>
       <li><strong>O mesmo vídeo em vários mergulhos:</strong> selecione os mergulhos (no iPhone, toque em Selecionar primeiro), escolha <strong>Editar … mergulhos…</strong> e adicione o link em <strong>Links de vídeo</strong>. Ele é adicionado a todos os mergulhos selecionados, e os links que eles já têm são mantidos.</li>
     </ul>
+
+    <h2 id="cards">Carteirinhas de certificação</h2>
+    <ul>
+      <li>Guarde cada certificação com uma foto da frente e do verso da carteirinha, pronta para mostrar na operadora de mergulho.</li>
+      <li>O Thermocline lê o texto da carteirinha no seu dispositivo e preenche os campos vazios: agência, curso, número da carteirinha, data, instrutor e número do instrutor. Os campos que ele preencheu aparecem em laranja no topo da carteirinha. Confira antes de salvar; você pode digitar por cima de qualquer um deles.</li>
+      <li>Muitas carteirinhas trazem os dados no verso, então adicione os dois lados.</li>
+      <li>Uma carteirinha nova começa sem agência. O texto da carteirinha a preenche, ou você escolhe; <strong>Salvar</strong> espera até haver uma.</li>
+    </ul>
+    <table class="how">
+      <colgroup><col class="act"><col class="ios"><col class="mac"></colgroup>
+      <thead><tr><th scope="col"><span class="sr">Tarefa</span></th><th scope="col" class="ios">iPhone e iPad</th><th scope="col" class="mac">Mac</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Adicionar uma carteirinha</th><td class="ios" data-label="iPhone e iPad"><span class="path">Perfil → Carteirinhas</span>, depois <strong>Adicionar certificação</strong> no topo da lista.</td><td class="mac" data-label="Mac"><span class="path">Ir → Carteirinhas</span> (⌘7), depois <strong>Adicionar Carteirinha</strong> (+ na barra de ferramentas).</td></tr>
+        <tr><th scope="row">Adicionar as fotos</th><td class="ios" data-label="iPhone e iPad"><strong>Escanear carteirinha</strong> usa a câmera: encontra a carteirinha e a endireita sem mudar as cores. Ou <strong>Escolher foto</strong> da sua biblioteca.</td><td class="mac" data-label="Mac"><strong>Escolher Imagem…</strong> em Frente ou Verso. Escolha um arquivo de imagem, ou uma foto de <strong>Fotos</strong> em Mídia na barra lateral do painel.</td></tr>
+        <tr><th scope="row">Mostrar</th><td class="ios" data-label="iPhone e iPad">Toque numa carteirinha para ver a frente e o verso. <span class="path">Perfil → Mostrar minhas carteirinhas</span> abre todas em tamanho grande.</td><td class="mac" data-label="Mac">Selecione uma carteirinha para ver os dados e as fotos.</td></tr>
+      </tbody>
+    </table>
 
     <h2 id="summary">Resumo e consumo de gás</h2>
     <div class="with-shot">

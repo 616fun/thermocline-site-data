@@ -71,7 +71,7 @@
 <div class="doc-hero">
   <div class="wrap">
     <h1>Przewodnik</h1>
-    <p>Jak korzystać z Thermocline na iPhonie, iPadzie i Macu, zadanie po zadaniu. Napisany dla wersji beta; menu mogą się jeszcze zmieniać między kompilacjami. Zaktualizowano 25 listopada 2026.</p>
+    <p>Jak korzystać z Thermocline na iPhonie, iPadzie i Macu, zadanie po zadaniu. Napisany dla wersji beta; menu mogą się jeszcze zmieniać między kompilacjami. Zaktualizowano 30 listopada 2026.</p>
   </div>
 </div>
 
@@ -104,6 +104,7 @@
         <li><a href="#gear">Sprzęt i butle</a></li>
         <li><a href="#merge">Scalanie i łączenie nurkowań</a></li>
         <li><a href="#photos">Zdjęcia i filmy</a></li>
+        <li><a href="#cards">Karty certyfikacyjne</a></li>
         <li><a href="#summary">Podsumowanie i zużycie gazu</a></li>
         <li><a href="#sync">Synchronizuj z iCloud</a></li>
         <li><a href="#data">Eksport i punkty przywracania</a></li>
@@ -221,19 +222,19 @@
     <h2 id="download">Pobieranie nurkowań z komputera</h2>
     <div class="with-shot">
       <div class="body">
-    <p>Najpierw przełącz komputer nurkowy w tryb Bluetooth. W Shearwater: <span class="path">Menu → Bluetooth</span>. Pozostaje w nim około dwóch minut. Pobierane są tylko nurkowania nowsze niż ostatnie pobranie.</p>
+    <p>Najpierw przełącz komputer nurkowy w tryb Bluetooth. W Shearwater: <span class="path">Menu → Bluetooth</span>. Pozostaje w nim około dwóch minut. Pobierane są tylko nurkowania nowsze niż najnowsze nurkowanie z tego komputera w Twoim logbooku, więc usunięte najnowsze nurkowanie wraca.</p>
     <table class="how">
       <colgroup><col class="act"><col class="ios"><col class="mac"></colgroup>
       <thead><tr><th scope="col"><span class="sr">Zadanie</span></th><th scope="col" class="ios">iPhone i iPad</th><th scope="col" class="mac">Mac</th></tr></thead>
       <tbody>
         <tr><th scope="row">Otwórz</th><td class="ios" data-label="iPhone i iPad"><span class="path">Logbook → Pobierz nurkowania</span></td><td class="mac" data-label="Mac"><span class="path">Plik → Pobierz z komputera nurkowego…</span> (⇧⌘D)</td></tr>
         <tr><th scope="row">Połącz</th><td class="ios" data-label="iPhone i iPad">Bluetooth. Wybierz swój komputer w sekcji <strong>W pobliżu</strong>; za pierwszym razem wpisz PIN pokazany na jego ekranie.</td><td class="mac" data-label="Mac">Wybierz <strong>Bluetooth</strong> lub <strong>Kabel USB</strong>. W przypadku kabla wybierz model komputera i jego port oraz wykonaj kroki z sekcji <strong>Zanim zaczniesz</strong>.</td></tr>
-        <tr><th scope="row">Zakończ</th><td class="ios" data-label="iPhone i iPad">Odznacz nurkowania, których nie chcesz, a potem <strong>Zachowaj</strong>. Odznaczone nurkowania zostają na komputerze i zostaną zaproponowane ponownie następnym razem.</td><td class="mac" data-label="Mac"><strong>Pobierz</strong>.</td></tr>
+        <tr><th scope="row">Zakończ</th><td class="ios" data-label="iPhone i iPad">Odznacz nurkowania, których nie chcesz, a potem <strong>Zachowaj</strong>. Odznaczone nurkowania zostają na komputerze i zostaną zaproponowane ponownie następnym razem.</td><td class="mac" data-label="Mac"><strong>Pobierz</strong>, potem odznacz nurkowania, których nie chcesz, i wybierz <strong>Zachowaj</strong>. Odznaczone nurkowania zostaną zaproponowane ponownie następnym razem.</td></tr>
       </tbody>
     </table>
     <p><strong>Pytanie o zegar.</strong> Przy pierwszym pobraniu z każdego komputera aplikacja pyta: <strong>Na jaką strefę jest ustawiony zegar komputera?</strong> Większość komputerów zapisuje czas lokalny bez strefy czasowej, więc dzięki temu godziny nurkowań są prawidłowe, gdy podróżujesz. Odpowiedź jest zapamiętywana dla tego komputera.</p>
     <p>Po wybraniu nurkowań możesz przejść przez nie po kolei, aby ustawić miejsce i gazy, albo wybrać <strong>Dokończ później</strong>: czekają wtedy w sekcji <a href="#confirm">Do potwierdzenia</a>.</p>
-    <p><strong>Usunięto nurkowanie i chcesz je odzyskać?</strong> Włącz <strong>Pobierz wszystkie nurkowania z komputera</strong>. Trwa to dłużej; nurkowania, które już są w logbooku, są pomijane.</p>
+    <p><strong>Usunięto starsze nurkowanie i chcesz je odzyskać?</strong> Włącz <strong>Pobierz wszystkie nurkowania z komputera</strong>. Trwa to dłużej; nurkowania, które już są w logbooku, są pomijane. Nurkowanie odzyskuje swój dawny numer, jeśli nie ma go żadne inne nurkowanie. Usunięte najnowsze nurkowanie wraca przy zwykłym pobieraniu.</p>
       </div>
       <div class="shots">
       <figure class="shot"><a href="../images/guide/pl/ios-download.jpg"><picture><source srcset="../images/guide/pl/ios-download.avif" type="image/avif"><img src="../images/guide/pl/ios-download.jpg" width="600" height="1304" loading="lazy" alt="Ekran pobierania na iPhonie: pytanie o strefę zegara dla Perdix 2, trzy zaznaczone nowe nurkowania i przycisk Zachowaj 3 nurkowania."></picture></a><figcaption>Pobieranie na iPhonie: pytanie o zegar, nowe nurkowania, a potem Zachowaj.</figcaption></figure>
@@ -292,6 +293,7 @@
       <li><strong>Rebreathery:</strong> z każdego komputera lub pliku, który je zapisuje, pasek ppO₂ pokazuje setpoint razem z ppO₂ „Voted”, czyli wartością, którą komputer wybiera na podstawie ogniw (oraz każdym ogniwem, jeśli zostało zapisane), a odczyt podaje setpoint w danej chwili. Przejście z diluentu na dowolny inny gaz jest oznaczane jako bailout.</li>
       <li><strong>Zużycie gazu:</strong> stuknij lub kliknij <strong>Jak?</strong> obok wartości SAC, aby zobaczyć wszystkie dane: butlę, jej pojemność wodną, ciśnienia, temperaturę i poprawkę na gaz rzeczywisty.</li>
       <li><strong>Edycja:</strong> możesz edytować każde nurkowanie. Poprawka zachowuje oryginalny odczyt z komputera.</li>
+      <li><strong>Partnerzy:</strong> dodawaj ich i usuwaj po wybraniu <strong>Edycja</strong>. W nurkowaniu są widoczni jako linki do wszystkich nurkowań z danym partnerem.</li>
       <li><strong>Balast:</strong> pierwsze stuknięcie + ustawia <strong>Bez balastu</strong> – dla nurkowania bez żadnego balastu. Następnie stuknij −, aby wyczyścić tę wartość.</li>
       <li><strong>Linki w notatkach:</strong> linki internetowe w notatkach nurkowania można stukać lub klikać. Gdy skończysz pisać, stuknij <strong>Gotowe</strong> nad klawiaturą: wtedy linki się pokazują, a link do YouTube lub Vimeo dostaje pod notatkami przycisk <strong>Dodaj … do linków do filmów</strong>. Aby znowu pisać w notatkach, wybierz <strong>Edytuj notatki</strong>.</li>
     </ul>
@@ -373,6 +375,7 @@
       <tbody>
         <tr><th scope="row">Zrób to sam</th><td class="ios" data-label="iPhone i iPad">Stuknij <strong>Wybierz</strong>, wybierz dwa nurkowania, a potem <strong>Scal</strong> lub <strong>Połącz</strong>.</td><td class="mac" data-label="Mac">Zaznacz dwa nurkowania i kliknij prawym przyciskiem: <strong>Scal te nurkowania…</strong> lub <strong>Połącz te nurkowania…</strong></td></tr>
         <tr><th scope="row">Zmiana zdania</th><td class="both" colspan="2"><strong>Cofnij</strong> od razu albo w dowolnym momencie <strong>Rozdziel te nurkowania</strong> w nurkowaniu.</td></tr>
+        <tr><th scope="row">Usuń scalone nurkowanie</th><td class="both" colspan="2">Thermocline zapyta, co usunąć: nurkowanie ze wszystkimi zapisami czy tylko zapis z jednego komputera. Usunięcie jednego zapisu zachowuje nurkowanie i wszystko, co do niego wpisano.</td></tr>
       </tbody>
     </table>
 
@@ -383,6 +386,23 @@
       <li><strong>Linki do filmów:</strong> wklej link do YouTube lub Vimeo pod zdjęciami nurkowania. Zachowywany jest tylko link. Link, który już jest w notatkach, można dodać stamtąd (zobacz <a href="#dive">Odczytywanie nurkowania</a>).</li>
       <li><strong>Ten sam film w kilku nurkowaniach:</strong> zaznacz nurkowania (na iPhonie najpierw stuknij Wybierz), wybierz <strong>Edytuj … nurkowania…</strong> i dodaj link w sekcji <strong>Linki do filmów</strong>. Zostanie dodany do każdego zaznaczonego nurkowania, a linki, które już mają, zostają zachowane.</li>
     </ul>
+
+    <h2 id="cards">Karty certyfikacyjne</h2>
+    <ul>
+      <li>Przechowuj każdy certyfikat ze zdjęciem przodu i tyłu karty, gotowy do pokazania w centrum nurkowym.</li>
+      <li>Thermocline odczytuje tekst karty na Twoim urządzeniu i uzupełnia puste pola: federację, kurs, numer karty, datę, instruktora i numer instruktora. Pola, które uzupełnił, są wypisane na pomarańczowo u góry karty. Sprawdź je przed zapisaniem; każde z nich możesz nadpisać.</li>
+      <li>Wiele kart ma dane wydrukowane na odwrocie, więc dodaj obie strony.</li>
+      <li>Nowa karta zaczyna bez federacji. Uzupełnia ją tekst karty albo wybierasz ją sam; <strong>Zachowaj</strong> czeka, aż federacja zostanie wybrana.</li>
+    </ul>
+    <table class="how">
+      <colgroup><col class="act"><col class="ios"><col class="mac"></colgroup>
+      <thead><tr><th scope="col"><span class="sr">Zadanie</span></th><th scope="col" class="ios">iPhone i iPad</th><th scope="col" class="mac">Mac</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Dodaj kartę</th><td class="ios" data-label="iPhone i iPad"><span class="path">Profil → Karty</span>, potem <strong>Dodaj certyfikat</strong> u góry listy.</td><td class="mac" data-label="Mac"><span class="path">Idź → Karty</span> (⌘7), potem <strong>Dodaj kartę</strong> (+ na pasku narzędzi).</td></tr>
+        <tr><th scope="row">Dodaj jej zdjęcia</th><td class="ios" data-label="iPhone i iPad"><strong>Skanuj kartę</strong> używa aparatu: znajduje kartę i prostuje ją bez zmiany kolorów. Albo <strong>Wybierz zdjęcie</strong> z biblioteki.</td><td class="mac" data-label="Mac"><strong>Wybierz obraz…</strong> w sekcji Przód lub Tył. Wybierz plik obrazu albo zdjęcie z aplikacji <strong>Zdjęcia</strong> w sekcji Multimedia na pasku bocznym okna.</td></tr>
+        <tr><th scope="row">Pokaż ją</th><td class="ios" data-label="iPhone i iPad">Stuknij kartę, aby zobaczyć jej przód i tył. <span class="path">Profil → Pokaż moje karty</span> otwiera je wszystkie w dużym rozmiarze.</td><td class="mac" data-label="Mac">Zaznacz kartę, aby zobaczyć jej dane i zdjęcia.</td></tr>
+      </tbody>
+    </table>
 
     <h2 id="summary">Podsumowanie i zużycie gazu</h2>
     <div class="with-shot">

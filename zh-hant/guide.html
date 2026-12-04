@@ -69,7 +69,7 @@
 <div class="doc-hero">
   <div class="wrap">
     <h1>指南</h1>
-    <p>如何在 iPhone、iPad 和 Mac 上使用 Thermocline，依任務逐項說明。本指南為測試版編寫；選單在不同版本之間仍可能變化。更新於 2026年11月25日。</p>
+    <p>如何在 iPhone、iPad 和 Mac 上使用 Thermocline，依任務逐項說明。本指南為測試版編寫；選單在不同版本之間仍可能變化。更新於 2026年11月30日。</p>
   </div>
 </div>
 
@@ -102,6 +102,7 @@
         <li><a href="#gear">裝備和氣瓶</a></li>
         <li><a href="#merge">合併和接合潛水</a></li>
         <li><a href="#photos">照片和影片</a></li>
+        <li><a href="#cards">潛水證照卡</a></li>
         <li><a href="#summary">摘要和呼吸</a></li>
         <li><a href="#sync">與 iCloud 同步</a></li>
         <li><a href="#data">輸出和還原點</a></li>
@@ -219,19 +220,19 @@
     <h2 id="download">從潛水電腦下載潛水</h2>
     <div class="with-shot">
       <div class="body">
-    <p>先讓潛水電腦進入藍牙模式。在 Shearwater 上：<span class="path">Menu → Bluetooth</span>。它會在該模式下保持大約兩分鐘。只會取得比你上次下載更新的潛水。</p>
+    <p>先讓潛水電腦進入藍牙模式。在 Shearwater 上：<span class="path">Menu → Bluetooth</span>。它會在該模式下保持大約兩分鐘。只會下載比你潛水日誌中來自這部潛水電腦的最新一次潛水更新的潛水，因此你刪除的最新一次潛水會回來。</p>
     <table class="how">
       <colgroup><col class="act"><col class="ios"><col class="mac"></colgroup>
       <thead><tr><th scope="col"><span class="sr">任務</span></th><th scope="col" class="ios">iPhone 和 iPad</th><th scope="col" class="mac">Mac</th></tr></thead>
       <tbody>
         <tr><th scope="row">打開</th><td class="ios" data-label="iPhone 和 iPad"><span class="path">潛水日誌 → 下載潛水</span></td><td class="mac" data-label="Mac"><span class="path">檔案 → 從潛水電腦下載⋯</span>（⇧⌘D）</td></tr>
         <tr><th scope="row">連接</th><td class="ios" data-label="iPhone 和 iPad">藍牙。在<strong>附近</strong>下選擇你的潛水電腦；首次連接時，輸入其螢幕上顯示的 PIN 碼。</td><td class="mac" data-label="Mac">選擇<strong>藍牙</strong>或<strong>USB 傳輸線</strong>。使用傳輸線時，選擇你的潛水電腦型號及其連接埠，並按照<strong>開始之前</strong>操作。</td></tr>
-        <tr><th scope="row">完成</th><td class="ios" data-label="iPhone 和 iPad">取消勾選你不需要的潛水，然後點一下<strong>保留</strong>。未勾選的潛水會留在潛水電腦上，下次會再次提供。</td><td class="mac" data-label="Mac"><strong>下載</strong>。</td></tr>
+        <tr><th scope="row">完成</th><td class="ios" data-label="iPhone 和 iPad">取消勾選你不需要的潛水，然後點一下<strong>保留</strong>。未勾選的潛水會留在潛水電腦上，下次會再次提供。</td><td class="mac" data-label="Mac"><strong>下載</strong>，然後取消勾選你不需要的潛水，並選擇<strong>保留</strong>。未勾選的潛水下次會再次提供。</td></tr>
       </tbody>
     </table>
     <p><strong>時鐘問題。</strong>每台潛水電腦的首次下載都會詢問<strong>潛水電腦的時鐘設定為哪個時區？</strong>大多數潛水電腦記錄的是不含時區的當地時間，因此這能讓你在旅行時保持潛水時間正確。答案會為該潛水電腦記住。</p>
     <p>選擇潛水後，你可以逐一查看，設定潛點和氣體，也可以選擇<strong>稍後完成</strong>：它們會在<a href="#confirm">待確認</a>中等待。</p>
-    <p><strong>刪除了一次潛水，想找回來？</strong>開啟<strong>下載電腦上的每一次潛水</strong>。這會花更長時間；已在你潛水日誌中的潛水會被略過。</p>
+    <p><strong>刪除了一次較早的潛水，想找回來？</strong>開啟<strong>下載電腦上的每一次潛水</strong>。這會花更長時間；已在你潛水日誌中的潛水會被略過。如果沒有其他潛水使用原本的編號，這次潛水會恢復原本的編號。你刪除的最新一次潛水，一般下載就會回來。</p>
       </div>
       <div class="shots">
       <figure class="shot"><a href="../images/guide/zh-hant/ios-download.jpg"><picture><source srcset="../images/guide/zh-hant/ios-download.avif" type="image/avif"><img src="../images/guide/zh-hant/ios-download.jpg" width="600" height="1304" loading="lazy" alt="iPhone 的下載畫面：Perdix 2 的時鐘時區問題、已勾選的三次新潛水，以及「保留 3 次潛水」按鈕。"></picture></a><figcaption>在 iPhone 上下載：時鐘問題、新的潛水，然後點一下「保留」。</figcaption></figure>
@@ -290,6 +291,7 @@
       <li><strong>循環呼吸器：</strong>對於任何記錄了相關資料的潛水電腦或檔案，ppO₂ 分欄會顯示設定點以及表決後的 ppO₂（如有記錄，還有每個感測器的數值），讀數會給出該時刻的設定點。從稀釋氣切換到任何其他氣體都會標記為備援氣體（bailout）。</li>
       <li><strong>氣體消耗：</strong>點一下或按一下 SAC 數字旁邊的<strong>怎麼算？</strong>查看每一項輸入：氣瓶、其水容積、壓力、溫度和真實氣體修正。</li>
       <li><strong>編輯：</strong>任何潛水都可以編輯。修正會保留潛水電腦的原始讀數。</li>
+      <li><strong>潛伴：</strong>在<strong>編輯</strong>中加入或移除。在潛水中，他們會顯示為連結，指向與該潛伴的所有潛水。</li>
       <li><strong>配重：</strong>第一次點一下 + 會設為<strong>無配重</strong>，用於沒有佩戴配重的潛水。從那裡點一下 − 即可清除。</li>
       <li><strong>備註中的連結：</strong>潛水備註中的網頁連結可以點一下或按一下。輸入完成後，點一下鍵盤上方的<strong>完成</strong>：連結隨即顯示，YouTube 或 Vimeo 連結會在備註下方出現一個<strong>將 … 加入影片連結</strong>按鈕。要再次在備註中輸入，請選擇<strong>編輯備註</strong>。</li>
     </ul>
@@ -371,6 +373,7 @@
       <tbody>
         <tr><th scope="row">自己操作</th><td class="ios" data-label="iPhone 和 iPad">點一下<strong>選取</strong>，選擇兩次潛水，然後點一下<strong>合併</strong>或<strong>接合</strong>。</td><td class="mac" data-label="Mac">選擇兩次潛水並按右鍵：<strong>合併這些潛水⋯</strong>或<strong>接合這些潛水⋯</strong></td></tr>
         <tr><th scope="row">改變主意</th><td class="both" colspan="2">立即<strong>還原</strong>，或隨時在該潛水上選擇<strong>拆分這些潛水</strong>。</td></tr>
+        <tr><th scope="row">刪除合併後的潛水</th><td class="both" colspan="2">系統會詢問你要刪除什麼：這次潛水及其全部紀錄，或只刪除一部潛水電腦的紀錄。只刪除一筆紀錄時，這次潛水和其中記錄的所有內容都會保留。</td></tr>
       </tbody>
     </table>
 
@@ -381,6 +384,23 @@
       <li><strong>影片連結：</strong>在潛水的照片下方貼上 YouTube 或 Vimeo 連結。只保留連結。備註中已有的連結可以從那裡加入（請參閱<a href="#dive">閱讀一次潛水</a>）。</li>
       <li><strong>同一個影片用於多次潛水：</strong>選擇這些潛水（在 iPhone 上，先點一下「選取」），選擇<strong>編輯 … 次潛水⋯</strong>，然後在<strong>影片連結</strong>下加入連結。它會加入到每次所選潛水中，它們已有的連結也會保留。</li>
     </ul>
+
+    <h2 id="cards">潛水證照卡</h2>
+    <ul>
+      <li>為每張證照保存卡片正面和背面的照片，隨時可以在潛水店出示。</li>
+      <li>Thermocline 會在你的裝置上讀取卡片上的文字，並填寫空白欄位：認證機構、課程、卡號、日期、教練和教練編號。它填寫的欄位會以橙色列在卡片頂部。儲存前請檢查；你可以改寫其中任何一項。</li>
+      <li>許多卡片把詳細資訊印在背面，所以請加入兩面。</li>
+      <li>新卡片開始時沒有認證機構。卡片上的文字會填寫它，或由你選擇；有了認證機構後才能<strong>儲存</strong>。</li>
+    </ul>
+    <table class="how">
+      <colgroup><col class="act"><col class="ios"><col class="mac"></colgroup>
+      <thead><tr><th scope="col"><span class="sr">任務</span></th><th scope="col" class="ios">iPhone 和 iPad</th><th scope="col" class="mac">Mac</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">加入卡片</th><td class="ios" data-label="iPhone 和 iPad"><span class="path">個人檔案 → 卡片</span>，然後點一下列表頂部的<strong>加入證照</strong>。</td><td class="mac" data-label="Mac"><span class="path">前往 → 卡片</span>（⌘7），然後<strong>加入卡片</strong>（工具列中的 +）。</td></tr>
+        <tr><th scope="row">加入照片</th><td class="ios" data-label="iPhone 和 iPad"><strong>掃描卡片</strong>使用相機：它會找到卡片並將其擺正，不改變顏色。也可以從圖庫中<strong>選擇照片</strong>。</td><td class="mac" data-label="Mac">在正面或背面下方選擇<strong>選擇影像⋯</strong>。選擇一個影像檔案，或從面板側邊欄「媒體」下的<strong>照片</strong>中選擇照片。</td></tr>
+        <tr><th scope="row">出示</th><td class="ios" data-label="iPhone 和 iPad">點一下卡片可查看正面和背面。<span class="path">個人檔案 → 顯示我的卡片</span>會將它們全部放大顯示。</td><td class="mac" data-label="Mac">選取一張卡片可查看其詳細資訊和照片。</td></tr>
+      </tbody>
+    </table>
 
     <h2 id="summary">摘要和呼吸</h2>
     <div class="with-shot">

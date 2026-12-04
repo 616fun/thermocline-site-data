@@ -71,7 +71,7 @@
 <div class="doc-hero">
   <div class="wrap">
     <h1>Guide</h1>
-    <p>Utiliser Thermocline sur iPhone, iPad et Mac, tâche par tâche. Rédigé pour la bêta ; les menus peuvent encore changer d'une version à l'autre. Mis à jour le 25 novembre 2026.</p>
+    <p>Utiliser Thermocline sur iPhone, iPad et Mac, tâche par tâche. Rédigé pour la bêta ; les menus peuvent encore changer d'une version à l'autre. Mis à jour le 30 novembre 2026.</p>
   </div>
 </div>
 
@@ -104,6 +104,7 @@
         <li><a href="#gear">Équipement et bouteilles</a></li>
         <li><a href="#merge">Fusionner et joindre</a></li>
         <li><a href="#photos">Photos et vidéo</a></li>
+        <li><a href="#cards">Cartes de niveau</a></li>
         <li><a href="#summary">Résumé et consommation</a></li>
         <li><a href="#sync">Synchroniser avec iCloud</a></li>
         <li><a href="#data">Export et points de restauration</a></li>
@@ -221,19 +222,19 @@
     <h2 id="download">Télécharger les plongées de votre ordinateur</h2>
     <div class="with-shot">
       <div class="body">
-    <p>Mettez d'abord l'ordinateur de plongée en mode Bluetooth. Sur un Shearwater : <span class="path">Menu → Bluetooth</span>. Il y reste environ deux minutes. Seules les plongées plus récentes que votre dernier téléchargement sont récupérées.</p>
+    <p>Mettez d'abord l'ordinateur de plongée en mode Bluetooth. Sur un Shearwater : <span class="path">Menu → Bluetooth</span>. Il y reste environ deux minutes. Seules les plongées plus récentes que la dernière plongée de cet ordinateur dans votre carnet sont téléchargées. Si vous avez supprimé la plus récente, elle revient donc.</p>
     <table class="how">
       <colgroup><col class="act"><col class="ios"><col class="mac"></colgroup>
       <thead><tr><th scope="col"><span class="sr">Tâche</span></th><th scope="col" class="ios">iPhone et iPad</th><th scope="col" class="mac">Mac</th></tr></thead>
       <tbody>
         <tr><th scope="row">Ouvrir</th><td class="ios" data-label="iPhone et iPad"><span class="path">Carnet de plongée → Télécharger les plongées</span></td><td class="mac" data-label="Mac"><span class="path">Fichier → Télécharger depuis l'ordinateur de plongée…</span> (⇧⌘D)</td></tr>
         <tr><th scope="row">Connecter</th><td class="ios" data-label="iPhone et iPad">Bluetooth. Choisissez votre ordinateur sous <strong>À proximité</strong> ; la première fois, saisissez le code PIN affiché sur son écran.</td><td class="mac" data-label="Mac">Choisissez <strong>Bluetooth</strong> ou <strong>Câble USB</strong>. Pour un câble, choisissez le modèle de votre ordinateur et son port, et suivez <strong>Avant de commencer</strong>.</td></tr>
-        <tr><th scope="row">Terminer</th><td class="ios" data-label="iPhone et iPad">Décochez les plongées que vous ne voulez pas, puis <strong>Garder</strong>. Les plongées décochées restent sur l'ordinateur et sont proposées à nouveau la fois suivante.</td><td class="mac" data-label="Mac"><strong>Télécharger</strong>.</td></tr>
+        <tr><th scope="row">Terminer</th><td class="ios" data-label="iPhone et iPad">Décochez les plongées que vous ne voulez pas, puis <strong>Garder</strong>. Les plongées décochées restent sur l'ordinateur et sont proposées à nouveau la fois suivante.</td><td class="mac" data-label="Mac"><strong>Télécharger</strong>, puis décochez les plongées que vous ne voulez pas et choisissez <strong>Garder</strong>. Les plongées décochées sont proposées à nouveau la fois suivante.</td></tr>
       </tbody>
     </table>
     <p><strong>La question de l'horloge.</strong> Le premier téléchargement depuis chaque ordinateur demande <strong>Sur quel fuseau l'horloge de l'ordinateur est-elle réglée ?</strong> La plupart des ordinateurs enregistrent l'heure locale sans fuseau horaire ; cette réponse garde donc vos heures de plongée justes quand vous voyagez. La réponse est mémorisée pour cet ordinateur.</p>
     <p>Après avoir choisi les plongées, vous pouvez les parcourir une par une pour définir le site et les gaz, ou <strong>Terminer plus tard</strong> : elles attendent dans <a href="#confirm">À confirmer</a>.</p>
-    <p><strong>Vous avez supprimé une plongée et voulez la récupérer ?</strong> Activez <strong>Télécharger toutes les plongées de l'ordinateur</strong>. C'est plus long ; les plongées déjà dans votre carnet sont ignorées.</p>
+    <p><strong>Vous avez supprimé une plongée plus ancienne et voulez la récupérer ?</strong> Activez <strong>Télécharger toutes les plongées de l'ordinateur</strong>. C'est plus long ; les plongées déjà dans votre carnet sont ignorées. La plongée retrouve son ancien numéro si aucune autre plongée ne l'a. Si vous avez supprimé la plus récente, un téléchargement normal la ramène.</p>
       </div>
       <div class="shots">
       <figure class="shot"><a href="../images/guide/fr/ios-download.jpg"><picture><source srcset="../images/guide/fr/ios-download.avif" type="image/avif"><img src="../images/guide/fr/ios-download.jpg" width="600" height="1304" loading="lazy" alt="L'écran de téléchargement sur iPhone : la question du fuseau de l'horloge pour un Perdix 2, trois nouvelles plongées cochées, et un bouton Garder 3 plongées."></picture></a><figcaption>Téléchargement sur iPhone : la question de l'horloge, les nouvelles plongées, puis Garder.</figcaption></figure>
@@ -292,6 +293,7 @@
       <li><strong>Recycleurs :</strong> pour tout ordinateur ou fichier qui les enregistre, la bande ppO₂ montre le setpoint avec la ppO₂ retenue par vote (et chaque cellule, quand elle est enregistrée), et la lecture donne le setpoint à cet instant. Un passage du diluant à tout autre gaz est indiqué comme bailout.</li>
       <li><strong>Consommation de gaz :</strong> touchez ou cliquez sur <strong>Comment ?</strong> à côté du chiffre de SAC pour voir chaque donnée : la bouteille, son volume en eau, les pressions, la température et la correction de gaz réel.</li>
       <li><strong>Modifications :</strong> modifiez n'importe quelle plongée. Une correction conserve la valeur d'origine de l'ordinateur.</li>
+      <li><strong>Binômes :</strong> ajoutez-les ou retirez-les dans <strong>Modifier</strong>. Sur la plongée, ils apparaissent comme des liens vers toutes les plongées avec ce binôme.</li>
       <li><strong>Lest :</strong> le premier toucher sur + définit <strong>Sans lest</strong>, pour une plongée sans lest porté. Touchez − à partir de là pour l'effacer.</li>
       <li><strong>Liens dans les notes :</strong> les liens web dans les notes d'une plongée peuvent être touchés ou cliqués. Quand vous avez fini de taper, touchez <strong>OK</strong> au-dessus du clavier : les liens s'affichent alors, et un lien YouTube ou Vimeo reçoit un bouton <strong>Ajouter … aux liens vidéo</strong> sous les notes. Pour taper à nouveau dans les notes, choisissez <strong>Modifier les notes</strong>.</li>
     </ul>
@@ -373,6 +375,7 @@
       <tbody>
         <tr><th scope="row">Le faire vous-même</th><td class="ios" data-label="iPhone et iPad">Touchez <strong>Sélectionner</strong>, choisissez deux plongées, puis <strong>Fusionner</strong> ou <strong>Joindre</strong>.</td><td class="mac" data-label="Mac">Sélectionnez deux plongées et faites un clic droit : <strong>Fusionner ces plongées…</strong> ou <strong>Joindre ces plongées…</strong></td></tr>
         <tr><th scope="row">Vous avez changé d'avis</th><td class="both" colspan="2"><strong>Annuler</strong> tout de suite, ou <strong>Séparer ces plongées</strong> sur la plongée, à tout moment.</td></tr>
+        <tr><th scope="row">Supprimer une plongée fusionnée</th><td class="both" colspan="2">On vous demande quoi supprimer : la plongée et tous ses enregistrements, ou seulement l'enregistrement d'un ordinateur. Supprimer un enregistrement conserve la plongée et tout ce qui y est noté.</td></tr>
       </tbody>
     </table>
 
@@ -383,6 +386,23 @@
       <li><strong>Liens vidéo :</strong> collez un lien YouTube ou Vimeo sous les photos d'une plongée. Seul le lien est conservé. Un lien déjà présent dans les notes peut être ajouté depuis celles-ci (voir <a href="#dive">Lire une plongée</a>).</li>
       <li><strong>La même vidéo sur plusieurs plongées :</strong> sélectionnez les plongées (sur iPhone, touchez d'abord Sélectionner), choisissez <strong>Modifier … plongées…</strong>, et ajoutez le lien sous <strong>Liens vidéo</strong>. Il est ajouté à chaque plongée sélectionnée, et les liens qu'elles ont déjà sont conservés.</li>
     </ul>
+
+    <h2 id="cards">Cartes de niveau</h2>
+    <ul>
+      <li>Conservez chaque niveau avec une photo du recto et du verso de la carte, prête à montrer dans un centre de plongée.</li>
+      <li>Thermocline lit le texte de la carte sur votre appareil et remplit les champs vides : organisme, cours, numéro de carte, date, moniteur et numéro de moniteur. Les champs remplis sont listés en orange en haut de la carte. Vérifiez-les avant d'enregistrer ; vous pouvez remplacer chacun d'eux.</li>
+      <li>Beaucoup de cartes impriment les détails au verso : ajoutez donc les deux faces.</li>
+      <li>Une nouvelle carte commence sans organisme. Le texte de la carte le remplit, ou vous le choisissez ; <strong>Enregistrer</strong> attend qu'il y en ait un.</li>
+    </ul>
+    <table class="how">
+      <colgroup><col class="act"><col class="ios"><col class="mac"></colgroup>
+      <thead><tr><th scope="col"><span class="sr">Tâche</span></th><th scope="col" class="ios">iPhone et iPad</th><th scope="col" class="mac">Mac</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Ajouter une carte</th><td class="ios" data-label="iPhone et iPad"><span class="path">Profil → Cartes</span>, puis <strong>Ajouter un niveau</strong> en haut de la liste.</td><td class="mac" data-label="Mac"><span class="path">Aller → Cartes</span> (⌘7), puis <strong>Ajouter une carte</strong> (+ dans la barre d'outils).</td></tr>
+        <tr><th scope="row">Ajouter ses photos</th><td class="ios" data-label="iPhone et iPad"><strong>Scanner la carte</strong> utilise l'appareil photo : il trouve la carte et la redresse sans changer ses couleurs. Ou <strong>Choisir une photo</strong> dans votre photothèque.</td><td class="mac" data-label="Mac"><strong>Choisir une image…</strong> sous Recto ou Verso. Choisissez un fichier image, ou une photo dans <strong>Photos</strong> sous Multimédia dans la barre latérale de la fenêtre.</td></tr>
+        <tr><th scope="row">La montrer</th><td class="ios" data-label="iPhone et iPad">Touchez une carte pour voir son recto et son verso. <span class="path">Profil → Afficher mes cartes</span> les ouvre toutes en grand.</td><td class="mac" data-label="Mac">Sélectionnez une carte pour voir ses détails et ses photos.</td></tr>
+      </tbody>
+    </table>
 
     <h2 id="summary">Résumé et consommation de gaz</h2>
     <div class="with-shot">

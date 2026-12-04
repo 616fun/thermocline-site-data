@@ -71,7 +71,7 @@
 <div class="doc-hero" style="--photo:url('../images/wreck-hatch.jpg')">
   <div class="wrap">
     <h1>Risoluzione dei problemi</h1>
-    <p>Trova il tuo problema qui sotto. Ognuno inizia dalla verifica più rapida. Aggiornata il 18 novembre 2026.</p>
+    <p>Trova il tuo problema qui sotto. Ognuno inizia dalla verifica più rapida. Aggiornata il 30 novembre 2026.</p>
   </div>
 </div>
 
@@ -87,6 +87,7 @@
       <li><a href="#numbers">Gas e SAC</a></li>
       <li><a href="#photos">Foto</a></li>
       <li><a href="#sites">Siti e Watch</a></li>
+      <li><a href="#cards">Brevetti</a></li>
       <li><a href="#send-log">Invia una segnalazione</a></li>
     </ol>
     </details>
@@ -125,7 +126,15 @@
       </details>
       <details id="no-new-dives">
         <summary>“Nessuna nuova immersione”</summary>
-        <p>Vengono scaricate solo le immersioni successive all'ultimo scaricamento. Se hai eliminato un'immersione e la rivuoi, attiva <strong>Scarica tutte le immersioni del computer</strong> e scarica di nuovo. Le immersioni già nel tuo logbook vengono saltate.</p>
+        <p>Vengono scaricate solo le immersioni successive alla più recente di questo computer nel tuo logbook. Se hai eliminato un'immersione più vecchia e la rivuoi, attiva <strong>Scarica tutte le immersioni del computer</strong> e scarica di nuovo. Le immersioni già nel tuo logbook vengono saltate.</p>
+      </details>
+      <details id="deleted-came-back">
+        <summary>Un'immersione che avevo eliminato è tornata dopo uno scaricamento</summary>
+        <p>Se era l'immersione più recente di quel computer, non è più nel tuo logbook, quindi lo scaricamento successivo la propone come nuova. Per lasciarla fuori, togli la spunta prima di <strong>Tieni</strong>. Viene riproposta finché nel tuo logbook non c'è un'immersione più recente di quel computer.</p>
+      </details>
+      <details id="dive-number">
+        <summary>Un'immersione recuperata ha un numero diverso</summary>
+        <p>Un'immersione più vecchia prende il numero libero tra l'immersione precedente e quella successiva. Se non ce n'è uno, prende il numero successivo alla tua immersione più recente. Puoi cambiare il numero di un'immersione in <strong>Modifica</strong>.</p>
       </details>
       <details id="download-stopped">
         <summary>Lo scaricamento si è interrotto a metà</summary>
@@ -336,6 +345,28 @@
       <details id="watch-spot-gone">
         <summary>Un punto è sparito dall'orologio</summary>
         <p>È normale. Un punto lascia l'orologio quando viene confermato o scartato sull'iPhone. Un punto confermato è un sito nel tuo logbook e si sincronizza con gli altri tuoi dispositivi.</p>
+      </details>
+    </div>
+    </section>
+
+    <section class="faq-group">
+    <h2 id="cards">Brevetti</h2>
+    <div class="faq">
+      <details id="card-misread">
+        <summary>I dati di un brevetto sono stati letti male, o per niente</summary>
+        <p>La lettura di un brevetto è un suggerimento: ogni campo compilato è elencato in arancione perché tu possa controllarlo, e puoi riscrivere qualsiasi campo. Le scritte lucide, in rilievo od olografiche si leggono in modo meno affidabile. Scatta la foto ben di fronte, con luce uniforme e senza riflessi, con il brevetto che occupa quasi tutta l'immagine. Molti brevetti riportano i dati sul retro, quindi aggiungi entrambi i lati.</p>
+      </details>
+      <details id="card-agency">
+        <summary>Salva resta grigio su un nuovo brevetto</summary>
+        <p>Un brevetto ha bisogno di una didattica. Un nuovo brevetto parte senza, e il testo del brevetto la compila solo quando il nome della didattica è stampato. Sceglila in <strong>Didattica</strong>, poi salva.</p>
+      </details>
+      <details id="card-duplicate">
+        <summary>Ho aggiunto di nuovo un brevetto e una copia è sparita</summary>
+        <p>Due brevetti con la stessa didattica, lo stesso corso e lo stesso numero sono la stessa certificazione, quindi Thermocline ne tiene una copia, con le foto di quella copia. Prima viene salvato un punto di ripristino chiamato <strong>Prima di fondere i duplicati</strong> (<span class="path">Profilo → I tuoi dati → Punti di ripristino</span> su iPhone, <span class="path">Impostazioni → Punti di ripristino</span> sul Mac). Per cambiare le foto di un brevetto, aprilo, scegli <strong>Modifica</strong> e sostituiscile.</p>
+      </details>
+      <details id="card-mac-choose">
+        <summary>Sul Mac, “Scegli immagine…” non faceva nulla</summary>
+        <p>Le build per Mac precedenti alla 23 ignoravano l'immagine scelta. Aggiorna l'app per Mac e sceglila di nuovo.</p>
       </details>
     </div>
     </section>

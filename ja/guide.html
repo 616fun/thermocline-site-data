@@ -71,7 +71,7 @@
 <div class="doc-hero">
   <div class="wrap">
     <h1>ガイド</h1>
-    <p>iPhone、iPad、Mac での Thermocline の使い方を、作業ごとに説明します。ベータ版向けに書いているため、メニューはビルドによって変わることがあります。2026年11月25日更新。</p>
+    <p>iPhone、iPad、Mac での Thermocline の使い方を、作業ごとに説明します。ベータ版向けに書いているため、メニューはビルドによって変わることがあります。2026年11月30日更新。</p>
   </div>
 </div>
 
@@ -104,6 +104,7 @@
         <li><a href="#gear">器材とタンク</a></li>
         <li><a href="#merge">ダイブの統合と結合</a></li>
         <li><a href="#photos">写真とビデオ</a></li>
+        <li><a href="#cards">Cカード</a></li>
         <li><a href="#summary">サマリーとガス消費</a></li>
         <li><a href="#sync">iCloud と同期</a></li>
         <li><a href="#data">書き出しと復元ポイント</a></li>
@@ -221,19 +222,19 @@
     <h2 id="download">コンピューターからダイブをダウンロード</h2>
     <div class="with-shot">
       <div class="body">
-    <p>まずダイブコンピューターを Bluetooth モードにします。Shearwater の場合: <span class="path">Menu → Bluetooth</span>。このモードは約 2 分間続きます。前回のダウンロード以降の新しいダイブだけを取得します。</p>
+    <p>まずダイブコンピューターを Bluetooth モードにします。Shearwater の場合: <span class="path">Menu → Bluetooth</span>。このモードは約 2 分間続きます。このコンピューターのダイブのうち、ログブックにある最新のものより新しいダイブだけをダウンロードします。そのため、削除した最新のダイブは戻ってきます。</p>
     <table class="how">
       <colgroup><col class="act"><col class="ios"><col class="mac"></colgroup>
       <thead><tr><th scope="col"><span class="sr">作業</span></th><th scope="col" class="ios">iPhone と iPad</th><th scope="col" class="mac">Mac</th></tr></thead>
       <tbody>
         <tr><th scope="row">開く</th><td class="ios" data-label="iPhone と iPad"><span class="path">ログブック → ダイブをダウンロード</span></td><td class="mac" data-label="Mac"><span class="path">ファイル → ダイブコンピューターからダウンロード…</span>（⇧⌘D）</td></tr>
         <tr><th scope="row">接続する</th><td class="ios" data-label="iPhone と iPad">Bluetooth。<strong>近くのデバイス</strong>でコンピューターを選びます。初回は、コンピューターの画面に表示される PIN を入力します。</td><td class="mac" data-label="Mac"><strong>Bluetooth</strong> または <strong>USB ケーブル</strong>を選びます。ケーブルの場合は、コンピューターのモデルとポートを選び、<strong>始める前に</strong>の手順に従ってください。</td></tr>
-        <tr><th scope="row">完了する</th><td class="ios" data-label="iPhone と iPad">不要なダイブのチェックを外し、<strong>残す</strong>を選びます。チェックを外したダイブはコンピューターに残り、次回また表示されます。</td><td class="mac" data-label="Mac"><strong>ダウンロード</strong>。</td></tr>
+        <tr><th scope="row">完了する</th><td class="ios" data-label="iPhone と iPad">不要なダイブのチェックを外し、<strong>残す</strong>を選びます。チェックを外したダイブはコンピューターに残り、次回また表示されます。</td><td class="mac" data-label="Mac"><strong>ダウンロード</strong>を選び、不要なダイブのチェックを外して<strong>残す</strong>を選びます。チェックを外したダイブは次回また表示されます。</td></tr>
       </tbody>
     </table>
     <p><strong>時計についての質問。</strong> 各コンピューターから初めてダウンロードするときに、<strong>コンピューターの時計はどのタイムゾーンに設定されていますか？</strong>と尋ねられます。ほとんどのコンピューターはタイムゾーンなしで現地時刻を記録するため、これによって旅行先でもダイブの時刻が正しく保たれます。回答はそのコンピューター用に記憶されます。</p>
     <p>ダイブを選んだあとは、1 本ずつ順にポイントとガスを設定するか、<strong>あとで完了する</strong>を選べます。その場合、ダイブは<a href="#confirm">要確認</a>で待機します。</p>
-    <p><strong>削除したダイブを戻したいときは？</strong> <strong>コンピューター内のすべてのダイブをダウンロード</strong>をオンにしてください。時間はかかりますが、すでにログブックにあるダイブはスキップされます。</p>
+    <p><strong>削除した古いダイブを戻したいときは？</strong> <strong>コンピューター内のすべてのダイブをダウンロード</strong>をオンにしてください。時間はかかりますが、すでにログブックにあるダイブはスキップされます。ほかのダイブがその番号を使っていなければ、ダイブは元の番号に戻ります。削除した最新のダイブは、通常のダウンロードで戻ってきます。</p>
       </div>
       <div class="shots">
       <figure class="shot"><a href="../images/guide/ja/ios-download.jpg"><picture><source srcset="../images/guide/ja/ios-download.avif" type="image/avif"><img src="../images/guide/ja/ios-download.jpg" width="600" height="1304" loading="lazy" alt="iPhone のダウンロード画面: Perdix 2 の時計のタイムゾーンについての質問、チェックの入った 3 本の新しいダイブ、「3 本のダイブを残す」ボタン。"></picture></a><figcaption>iPhone でのダウンロード: 時計についての質問、新しいダイブ、そして「残す」。</figcaption></figure>
@@ -292,6 +293,7 @@
       <li><strong>リブリーザー:</strong> 記録しているコンピューターやファイルであれば、ppO₂ の帯にセットポイントと Voted の ppO₂（記録されていれば各セルも）が表示され、読み取り値にはその時点のセットポイントが示されます。希釈ガスからほかのガスへの切り替えは、ベイルアウトとして表示されます。</li>
       <li><strong>ガス消費:</strong> SAC の数値の横にある<strong>計算方法</strong>をタップまたはクリックすると、タンク、その内容積、圧力、水温、実在気体補正など、すべての入力値を確認できます。</li>
       <li><strong>編集:</strong> どのダイブも編集できます。修正しても、コンピューターの元の値は残ります。</li>
+      <li><strong>バディ:</strong> <strong>編集</strong>で追加または削除します。ダイブ上では、そのバディとのすべてのダイブへのリンクとして表示されます。</li>
       <li><strong>ウエイト:</strong> + を初めてタップすると<strong>ウエイトなし</strong>になります。ウエイトを着けなかったダイブ用です。そこから − をタップすると消去されます。</li>
       <li><strong>メモ内のリンク:</strong> ダイブのメモにある Web リンクは、タップまたはクリックできます。入力が終わったら、キーボードの上の<strong>完了</strong>をタップしてください。リンクが表示され、YouTube や Vimeo のリンクには、メモの下に<strong>… をビデオリンクに追加</strong>ボタンが表示されます。メモにもう一度入力するには、<strong>メモを編集</strong>を選びます。</li>
     </ul>
@@ -373,6 +375,7 @@
       <tbody>
         <tr><th scope="row">自分で行う</th><td class="ios" data-label="iPhone と iPad"><strong>選択</strong>をタップして 2 本のダイブを選び、<strong>統合</strong>または<strong>結合</strong>をタップします。</td><td class="mac" data-label="Mac">2 本のダイブを選択して右クリックし、<strong>これらのダイブを統合…</strong>または<strong>これらのダイブを結合…</strong>を選びます。</td></tr>
         <tr><th scope="row">やめたくなったら</th><td class="both" colspan="2">すぐに<strong>取り消す</strong>か、いつでもダイブ上の<strong>これらのダイブを分割</strong>を使います。</td></tr>
+        <tr><th scope="row">統合したダイブを削除する</th><td class="both" colspan="2">何を削除するかを尋ねられます。ダイブとそのすべての記録か、1 台のコンピューターの記録だけかを選びます。記録を 1 つだけ削除しても、ダイブとそこに記録した内容はすべて残ります。</td></tr>
       </tbody>
     </table>
 
@@ -383,6 +386,23 @@
       <li><strong>ビデオリンク:</strong> ダイブの写真の下に YouTube または Vimeo のリンクを貼り付けます。保存されるのはリンクだけです。メモにすでにあるリンクは、そこから追加できます（<a href="#dive">ダイブを読む</a>を参照）。</li>
       <li><strong>複数のダイブに同じビデオを:</strong> ダイブを選択し（iPhone では先に「選択」をタップ）、<strong>… 本のダイブを編集…</strong>を選んで、<strong>ビデオリンク</strong>にリンクを追加します。選択したすべてのダイブに追加され、各ダイブにすでにあるリンクは残ります。</li>
     </ul>
+
+    <h2 id="cards">Cカード</h2>
+    <ul>
+      <li>認定ごとにカードの表と裏の写真を保存しておけば、ダイビングショップですぐに見せられます。</li>
+      <li>Thermocline はデバイス上でカードの文字を読み取り、空欄の項目を埋めます: 指導団体、コース、カード番号、日付、インストラクター、インストラクター番号。埋めた項目は、カードの上部にオレンジ色で一覧表示されます。保存する前に確認してください。どの項目も上書きできます。</li>
+      <li>多くのカードは詳細が裏面に印刷されているので、両面を追加してください。</li>
+      <li>新しいカードには指導団体が設定されていません。カードの文字から埋まるか、自分で選びます。指導団体が決まるまで<strong>保存</strong>はできません。</li>
+    </ul>
+    <table class="how">
+      <colgroup><col class="act"><col class="ios"><col class="mac"></colgroup>
+      <thead><tr><th scope="col"><span class="sr">作業</span></th><th scope="col" class="ios">iPhone と iPad</th><th scope="col" class="mac">Mac</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">カードを追加する</th><td class="ios" data-label="iPhone と iPad"><span class="path">プロフィール → カード</span> で、一覧の上部にある<strong>認定を追加</strong>をタップします。</td><td class="mac" data-label="Mac"><span class="path">移動 → カード</span>（⌘7）で<strong>カードを追加</strong>（ツールバーの +）。</td></tr>
+        <tr><th scope="row">写真を追加する</th><td class="ios" data-label="iPhone と iPad"><strong>カードをスキャン</strong>はカメラを使います。カードを見つけ、色を変えずにまっすぐに補正します。または、ライブラリから<strong>写真を選択</strong>します。</td><td class="mac" data-label="Mac">「表」または「裏」の下にある<strong>画像を選択…</strong>。画像ファイルを選ぶか、パネルのサイドバーの「メディア」にある<strong>写真</strong>から写真を選びます。</td></tr>
+        <tr><th scope="row">見せる</th><td class="ios" data-label="iPhone と iPad">カードをタップすると、表と裏が表示されます。<span class="path">プロフィール → カードを表示</span> で、すべてのカードが大きく表示されます。</td><td class="mac" data-label="Mac">カードを選択すると、詳細と写真が表示されます。</td></tr>
+      </tbody>
+    </table>
 
     <h2 id="summary">サマリーとガス消費</h2>
     <div class="with-shot">

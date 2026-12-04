@@ -71,7 +71,7 @@
 <div class="doc-hero" style="--photo:url('../images/wreck-hatch.jpg')">
   <div class="wrap">
     <h1>Solução de problemas</h1>
-    <p>Encontre seu problema abaixo. Cada um começa pela verificação mais rápida. Atualizado em 18 de novembro de 2026.</p>
+    <p>Encontre seu problema abaixo. Cada um começa pela verificação mais rápida. Atualizado em 30 de novembro de 2026.</p>
   </div>
 </div>
 
@@ -87,6 +87,7 @@
       <li><a href="#numbers">Gás e SAC</a></li>
       <li><a href="#photos">Fotos</a></li>
       <li><a href="#sites">Pontos e o Watch</a></li>
+      <li><a href="#cards">Carteirinhas</a></li>
       <li><a href="#send-log">Enviar um relatório</a></li>
     </ol>
     </details>
@@ -125,7 +126,15 @@
       </details>
       <details id="no-new-dives">
         <summary>"Nenhum mergulho novo"</summary>
-        <p>Só são buscados os mergulhos mais novos que o seu último download. Se você apagou um mergulho e quer de volta, ative <strong>Baixar todos os mergulhos do computador</strong> e baixe de novo. Mergulhos que já estão no seu logbook são ignorados.</p>
+        <p>Só são baixados os mergulhos mais novos que o mais recente deste computador no seu logbook. Se você apagou um mergulho mais antigo e quer de volta, ative <strong>Baixar todos os mergulhos do computador</strong> e baixe de novo. Mergulhos que já estão no seu logbook são ignorados.</p>
+      </details>
+      <details id="deleted-came-back">
+        <summary>Um mergulho que apaguei voltou depois de um download</summary>
+        <p>Se era o mergulho mais recente daquele computador, ele não está mais no seu logbook, então o próximo download o oferece como novo. Para deixá-lo de fora, desmarque-o antes de <strong>Manter</strong>. Ele é oferecido de novo até haver no seu logbook um mergulho mais novo daquele computador.</p>
+      </details>
+      <details id="dive-number">
+        <summary>Um mergulho que recuperei está com outro número</summary>
+        <p>Um mergulho mais antigo recebe o número livre entre os mergulhos de antes e de depois. Se não houver nenhum, recebe o próximo número depois do seu mergulho mais recente. Você pode mudar o número de um mergulho em <strong>Editar</strong>.</p>
       </details>
       <details id="download-stopped">
         <summary>O download parou no meio</summary>
@@ -336,6 +345,28 @@
       <details id="watch-spot-gone">
         <summary>Um local sumiu do relógio</summary>
         <p>Isso é esperado. Um local sai do relógio assim que é confirmado ou descartado no iPhone. Um local confirmado é um ponto no seu logbook e sincroniza com seus outros dispositivos.</p>
+      </details>
+    </div>
+    </section>
+
+    <section class="faq-group">
+    <h2 id="cards">Carteirinhas de certificação</h2>
+    <div class="faq">
+      <details id="card-misread">
+        <summary>Os dados de uma carteirinha foram lidos errado, ou não foram lidos</summary>
+        <p>A leitura da carteirinha é uma sugestão: cada campo que ela preencheu aparece em laranja para você conferir, e você pode digitar por cima de qualquer um deles. Letras brilhantes, em relevo ou holográficas são lidas com menos confiabilidade. Tire a foto de frente, com luz uniforme e sem reflexo, com a carteirinha ocupando quase toda a imagem. Muitas carteirinhas trazem os dados no verso, então adicione os dois lados.</p>
+      </details>
+      <details id="card-agency">
+        <summary>Salvar continua cinza numa carteirinha nova</summary>
+        <p>Uma carteirinha precisa de uma agência. Uma carteirinha nova começa sem nenhuma, e o texto da carteirinha só a preenche quando o nome da agência está impresso. Escolha em <strong>Agência</strong> e depois salve.</p>
+      </details>
+      <details id="card-duplicate">
+        <summary>Adicionei uma carteirinha de novo e uma cópia sumiu</summary>
+        <p>Duas carteirinhas com a mesma agência, o mesmo curso e o mesmo número da carteirinha são a mesma certificação, então o Thermocline mantém uma cópia, com as fotos dessa cópia. Antes, é salvo um ponto de restauração chamado <strong>Antes de mesclar duplicados</strong> (<span class="path">Perfil → Seus dados → Pontos de restauração</span> no iPhone, <span class="path">Ajustes → Pontos de Restauração</span> no Mac). Para mudar as fotos de uma carteirinha, abra a carteirinha, escolha <strong>Editar</strong> e substitua as fotos.</p>
+      </details>
+      <details id="card-mac-choose">
+        <summary>No Mac, Escolher Imagem… não fez nada</summary>
+        <p>As builds do Mac anteriores à 23 ignoravam a imagem escolhida. Atualize o app do Mac e escolha a imagem de novo.</p>
       </details>
     </div>
     </section>

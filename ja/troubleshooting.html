@@ -71,7 +71,7 @@
 <div class="doc-hero" style="--photo:url('../images/wreck-hatch.jpg')">
   <div class="wrap">
     <h1>トラブルシューティング</h1>
-    <p>以下から該当する問題を探してください。それぞれ、まず確認すべきことから始めています。2026年11月18日更新。</p>
+    <p>以下から該当する問題を探してください。それぞれ、まず確認すべきことから始めています。2026年11月30日更新。</p>
   </div>
 </div>
 
@@ -87,6 +87,7 @@
       <li><a href="#numbers">ガスと SAC</a></li>
       <li><a href="#photos">写真</a></li>
       <li><a href="#sites">ポイントと Watch</a></li>
+      <li><a href="#cards">カード</a></li>
       <li><a href="#send-log">レポートを送る</a></li>
     </ol>
     </details>
@@ -125,7 +126,15 @@
       </details>
       <details id="no-new-dives">
         <summary>「新しいダイブはありません」</summary>
-        <p>前回のダウンロード以降の新しいダイブだけを取得します。削除したダイブを戻したい場合は、<strong>コンピューター内のすべてのダイブをダウンロード</strong>をオンにして、もう一度ダウンロードしてください。すでにログブックにあるダイブはスキップされます。</p>
+        <p>このコンピューターのダイブのうち、ログブックにある最新のものより新しいダイブだけをダウンロードします。削除した古いダイブを戻したい場合は、<strong>コンピューター内のすべてのダイブをダウンロード</strong>をオンにして、もう一度ダウンロードしてください。すでにログブックにあるダイブはスキップされます。</p>
+      </details>
+      <details id="deleted-came-back">
+        <summary>削除したダイブがダウンロード後に戻ってきた</summary>
+        <p>そのコンピューターの最新のダイブだった場合、ログブックにはもうないため、次のダウンロードで新しいダイブとして表示されます。取り込まないようにするには、<strong>残す</strong>を選ぶ前にチェックを外してください。そのコンピューターのより新しいダイブがログブックに入るまで、毎回表示されます。</p>
+      </details>
+      <details id="dive-number">
+        <summary>戻したダイブの番号が違う</summary>
+        <p>古いダイブには、前後のダイブの間で使われていない番号が付きます。そのような番号がない場合は、最新のダイブの次の番号が付きます。ダイブの番号は<strong>編集</strong>で変更できます。</p>
       </details>
       <details id="download-stopped">
         <summary>ダウンロードが途中で止まった</summary>
@@ -336,6 +345,28 @@
       <details id="watch-spot-gone">
         <summary>ウォッチから地点が消えた</summary>
         <p>これは想定どおりの動作です。iPhone で確定または破棄した地点は、ウォッチから消えます。確定した地点はログブックのポイントになり、ほかのデバイスへ同期されます。</p>
+      </details>
+    </div>
+    </section>
+
+    <section class="faq-group">
+    <h2 id="cards">Cカード</h2>
+    <div class="faq">
+      <details id="card-misread">
+        <summary>カードの詳細が間違って読み取られた、または読み取られなかった</summary>
+        <p>カードの読み取りは提案です。埋めた項目はすべてオレンジ色で一覧表示されるので確認でき、どの項目も上書きできます。光沢のある文字、浮き出し文字、ホログラムの文字は読み取りにくくなります。カードを正面から、反射のない均一な明るさで、写真の大部分をカードが占めるように撮影してください。多くのカードは詳細が裏面に印刷されているので、両面を追加してください。</p>
+      </details>
+      <details id="card-agency">
+        <summary>新しいカードで「保存」がグレーのまま</summary>
+        <p>カードには指導団体が必要です。新しいカードには指導団体が設定されておらず、カードの文字から埋まるのは指導団体名が印刷されている場合だけです。<strong>指導団体</strong>で選んでから保存してください。</p>
+      </details>
+      <details id="card-duplicate">
+        <summary>カードをもう一度追加したら、片方が消えた</summary>
+        <p>指導団体、コース、カード番号が同じ 2 枚のカードは同じ認定なので、Thermocline は 1 枚だけを、その写真とともに残します。先に<strong>重複の統合の前</strong>という名前の復元ポイントが保存されます（iPhone では <span class="path">プロフィール → データ → 復元ポイント</span>、Mac では <span class="path">設定 → 復元ポイント</span>）。カードの写真を変更するには、カードを開いて<strong>編集</strong>を選び、写真を置き換えてください。</p>
+      </details>
+      <details id="card-mac-choose">
+        <summary>Mac で「画像を選択…」を選んでも何も起きない</summary>
+        <p>ビルド 23 より前の Mac アプリでは、選んだ画像が無視されていました。Mac アプリをアップデートして、もう一度選んでください。</p>
       </details>
     </div>
     </section>

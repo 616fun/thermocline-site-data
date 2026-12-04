@@ -71,7 +71,7 @@
 <div class="doc-hero">
   <div class="wrap">
     <h1>Anleitung</h1>
-    <p>So verwenden Sie Thermocline auf iPhone, iPad und Mac, Aufgabe für Aufgabe. Geschrieben für die Beta; Menüs können sich zwischen Builds noch ändern. Stand: 25. November 2026.</p>
+    <p>So verwenden Sie Thermocline auf iPhone, iPad und Mac, Aufgabe für Aufgabe. Geschrieben für die Beta; Menüs können sich zwischen Builds noch ändern. Stand: 30. November 2026.</p>
   </div>
 </div>
 
@@ -104,6 +104,7 @@
         <li><a href="#gear">Ausrüstung und Flaschen</a></li>
         <li><a href="#merge">Tauchgänge zusammenführen und verbinden</a></li>
         <li><a href="#photos">Fotos und Video</a></li>
+        <li><a href="#cards">Brevetkarten</a></li>
         <li><a href="#summary">Übersicht und Gasverbrauch</a></li>
         <li><a href="#sync">Mit iCloud synchronisieren</a></li>
         <li><a href="#data">Export und Wiederherstellungspunkte</a></li>
@@ -221,19 +222,19 @@
     <h2 id="download">Tauchgänge vom Computer herunterladen</h2>
     <div class="with-shot">
       <div class="body">
-    <p>Versetzen Sie den Tauchcomputer zuerst in seinen Bluetooth-Modus. Bei einem Shearwater: <span class="path">Menu → Bluetooth</span>. Er bleibt etwa zwei Minuten darin. Nur Tauchgänge, die neuer als Ihr letzter Download sind, werden geholt.</p>
+    <p>Versetzen Sie den Tauchcomputer zuerst in seinen Bluetooth-Modus. Bei einem Shearwater: <span class="path">Menu → Bluetooth</span>. Er bleibt etwa zwei Minuten darin. Nur Tauchgänge, die neuer als der neueste Tauchgang dieses Computers in Ihrem Logbuch sind, werden heruntergeladen. Ein neuester Tauchgang, den Sie gelöscht haben, kommt deshalb zurück.</p>
     <table class="how">
       <colgroup><col class="act"><col class="ios"><col class="mac"></colgroup>
       <thead><tr><th scope="col"><span class="sr">Aufgabe</span></th><th scope="col" class="ios">iPhone und iPad</th><th scope="col" class="mac">Mac</th></tr></thead>
       <tbody>
         <tr><th scope="row">Öffnen</th><td class="ios" data-label="iPhone und iPad"><span class="path">Logbuch → Tauchgänge herunterladen</span></td><td class="mac" data-label="Mac"><span class="path">Ablage → Vom Tauchcomputer herunterladen …</span> (⇧⌘D)</td></tr>
         <tr><th scope="row">Verbinden</th><td class="ios" data-label="iPhone und iPad">Bluetooth. Wählen Sie Ihren Computer unter <strong>In der Nähe</strong>; beim ersten Mal geben Sie die PIN ein, die auf seinem Display steht.</td><td class="mac" data-label="Mac">Wählen Sie <strong>Bluetooth</strong> oder <strong>USB-Kabel</strong>. Für ein Kabel wählen Sie das Modell Ihres Computers und seinen Port und folgen <strong>Bevor Sie beginnen</strong>.</td></tr>
-        <tr><th scope="row">Abschließen</th><td class="ios" data-label="iPhone und iPad">Entfernen Sie das Häkchen bei jedem Tauchgang, den Sie nicht möchten, dann <strong>Behalten</strong>. Tauchgänge ohne Häkchen bleiben auf dem Computer und werden beim nächsten Mal wieder angeboten.</td><td class="mac" data-label="Mac"><strong>Herunterladen</strong>.</td></tr>
+        <tr><th scope="row">Abschließen</th><td class="ios" data-label="iPhone und iPad">Entfernen Sie das Häkchen bei jedem Tauchgang, den Sie nicht möchten, dann <strong>Behalten</strong>. Tauchgänge ohne Häkchen bleiben auf dem Computer und werden beim nächsten Mal wieder angeboten.</td><td class="mac" data-label="Mac"><strong>Herunterladen</strong>, dann entfernen Sie das Häkchen bei jedem Tauchgang, den Sie nicht möchten, und wählen <strong>Behalten</strong>. Tauchgänge ohne Häkchen werden beim nächsten Mal wieder angeboten.</td></tr>
       </tbody>
     </table>
     <p><strong>Die Frage nach der Uhr.</strong> Beim ersten Download von jedem Computer fragt die App: <strong>Auf welche Zone ist die Uhr des Computers eingestellt?</strong> Die meisten Computer zeichnen Ortszeit ohne Zeitzone auf, daher bleiben so Ihre Tauchzeiten auf Reisen richtig. Die Antwort wird für diesen Computer gemerkt.</p>
     <p>Nach der Auswahl der Tauchgänge können Sie sie einzeln durchgehen, um Tauchplatz und Gase festzulegen, oder <strong>Später abschließen</strong>: Dann warten sie unter <a href="#confirm">Zu bestätigen</a>.</p>
-    <p><strong>Einen Tauchgang gelöscht und Sie möchten ihn zurück?</strong> Schalten Sie <strong>Jeden Tauchgang auf dem Computer herunterladen</strong> ein. Das dauert länger; Tauchgänge, die schon in Ihrem Logbuch sind, werden übersprungen.</p>
+    <p><strong>Einen älteren Tauchgang gelöscht und Sie möchten ihn zurück?</strong> Schalten Sie <strong>Jeden Tauchgang auf dem Computer herunterladen</strong> ein. Das dauert länger; Tauchgänge, die schon in Ihrem Logbuch sind, werden übersprungen. Der Tauchgang bekommt seine alte Nummer zurück, wenn kein anderer Tauchgang sie hat. Einen neuesten Tauchgang, den Sie gelöscht haben, bringt ein normaler Download zurück.</p>
       </div>
       <div class="shots">
       <figure class="shot"><a href="../images/guide/de/ios-download.jpg"><picture><source srcset="../images/guide/de/ios-download.avif" type="image/avif"><img src="../images/guide/de/ios-download.jpg" width="600" height="1304" loading="lazy" alt="Der Download-Bildschirm auf dem iPhone: die Frage nach der Zeitzone der Uhr für einen Perdix 2, drei neue Tauchgänge mit Häkchen und eine Taste zum Behalten von 3 Tauchgängen."></picture></a><figcaption>Herunterladen auf dem iPhone: die Frage nach der Uhr, die neuen Tauchgänge, dann Behalten.</figcaption></figure>
@@ -292,6 +293,7 @@
       <li><strong>Kreislaufgeräte:</strong> Bei jedem Computer und jeder Datei, die sie aufzeichnen, zeigt die ppO₂-Leiste den Setpoint mit dem per Voting ermittelten ppO₂ (und jede Zelle, wo aufgezeichnet), und die Anzeige gibt den Setpoint in diesem Moment an. Ein Wechsel vom Diluent auf ein anderes Gas wird als Bailout gekennzeichnet.</li>
       <li><strong>Gasverbrauch:</strong> Tippen oder klicken Sie auf <strong>Wie?</strong> neben dem AMV-Wert, um jeden Eingabewert zu sehen: die Flasche, ihr Wasservolumen, Drücke, Temperatur und die Realgas-Korrektur.</li>
       <li><strong>Bearbeiten:</strong> Bearbeiten Sie jeden Tauchgang. Eine Korrektur behält den ursprünglichen Messwert des Computers.</li>
+      <li><strong>Buddys:</strong> Fügen Sie sie unter <strong>Bearbeiten</strong> hinzu oder entfernen Sie sie. Beim Tauchgang erscheinen sie als Links zu jedem Tauchgang mit diesem Buddy.</li>
       <li><strong>Blei:</strong> Das erste Tippen auf + setzt <strong>Kein Blei</strong>, für einen Tauchgang ohne Blei. Tippen Sie von dort auf −, um es zu löschen.</li>
       <li><strong>Links in Notizen:</strong> Weblinks in den Notizen eines Tauchgangs lassen sich antippen oder anklicken. Wenn Sie mit dem Tippen fertig sind, tippen Sie auf <strong>Fertig</strong> über der Tastatur: Dann erscheinen die Links, und ein YouTube- oder Vimeo-Link bekommt unter den Notizen eine Taste <strong>… zu den Videolinks hinzufügen</strong>. Um wieder in die Notizen zu schreiben, wählen Sie <strong>Notizen bearbeiten</strong>.</li>
     </ul>
@@ -373,6 +375,7 @@
       <tbody>
         <tr><th scope="row">Selbst machen</th><td class="ios" data-label="iPhone und iPad">Tippen Sie auf <strong>Auswählen</strong>, wählen Sie zwei Tauchgänge, dann <strong>Zusammenführen</strong> oder <strong>Verbinden</strong>.</td><td class="mac" data-label="Mac">Wählen Sie zwei Tauchgänge aus und klicken Sie mit der rechten Maustaste: <strong>Diese Tauchgänge zusammenführen …</strong> oder <strong>Diese Tauchgänge verbinden …</strong></td></tr>
         <tr><th scope="row">Es sich anders überlegt</th><td class="both" colspan="2">Sofort <strong>Widerrufen</strong> oder jederzeit beim Tauchgang <strong>Diese Tauchgänge trennen</strong>.</td></tr>
+        <tr><th scope="row">Einen zusammengeführten Tauchgang löschen</th><td class="both" colspan="2">Sie werden gefragt, was gelöscht werden soll: der Tauchgang mit allen seinen Aufzeichnungen oder nur die Aufzeichnung eines Computers. Wenn Sie eine Aufzeichnung löschen, bleiben der Tauchgang und alles, was dazu geloggt ist, erhalten.</td></tr>
       </tbody>
     </table>
 
@@ -383,6 +386,23 @@
       <li><strong>Videolinks:</strong> Fügen Sie unter den Fotos eines Tauchgangs einen YouTube- oder Vimeo-Link ein. Nur der Link wird gespeichert. Ein Link, der schon in den Notizen steht, kann von dort hinzugefügt werden (siehe <a href="#dive">Einen Tauchgang lesen</a>).</li>
       <li><strong>Dasselbe Video bei mehreren Tauchgängen:</strong> Wählen Sie die Tauchgänge aus (auf dem iPhone zuerst auf Auswählen tippen), wählen Sie <strong>… Tauchgänge bearbeiten …</strong> und fügen Sie den Link unter <strong>Videolinks</strong> hinzu. Er wird jedem ausgewählten Tauchgang hinzugefügt, und Links, die sie schon haben, bleiben erhalten.</li>
     </ul>
+
+    <h2 id="cards">Brevetkarten</h2>
+    <ul>
+      <li>Bewahren Sie jedes Brevet mit einem Foto der Vorder- und Rückseite der Karte auf, bereit zum Vorzeigen in einer Tauchbasis.</li>
+      <li>Thermocline liest den Text der Karte auf Ihrem Gerät und füllt leere Felder aus: Verband, Kurs, Kartennummer, Datum, Instructor und Instructor-Nummer. Ausgefüllte Felder werden oben auf der Karte in Orange aufgelistet. Prüfen Sie sie vor dem Sichern; Sie können jedes davon überschreiben.</li>
+      <li>Viele Karten tragen die Angaben auf der Rückseite, fügen Sie also beide Seiten hinzu.</li>
+      <li>Eine neue Karte hat noch keinen Verband. Der Text der Karte füllt ihn aus, oder Sie wählen ihn; <strong>Sichern</strong> wartet, bis einer gewählt ist.</li>
+    </ul>
+    <table class="how">
+      <colgroup><col class="act"><col class="ios"><col class="mac"></colgroup>
+      <thead><tr><th scope="col"><span class="sr">Aufgabe</span></th><th scope="col" class="ios">iPhone und iPad</th><th scope="col" class="mac">Mac</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Eine Karte hinzufügen</th><td class="ios" data-label="iPhone und iPad"><span class="path">Profil → Karten</span>, dann <strong>Brevet hinzufügen</strong> oben in der Liste.</td><td class="mac" data-label="Mac"><span class="path">Gehe zu → Karten</span> (⌘7), dann <strong>Karte hinzufügen</strong> (+ in der Symbolleiste).</td></tr>
+        <tr><th scope="row">Ihre Fotos hinzufügen</th><td class="ios" data-label="iPhone und iPad"><strong>Karte scannen</strong> nutzt die Kamera: Die App findet die Karte und richtet sie gerade aus, ohne ihre Farben zu ändern. Oder <strong>Foto wählen</strong> aus Ihrer Mediathek.</td><td class="mac" data-label="Mac"><strong>Bild auswählen …</strong> unter Vorderseite oder Rückseite. Wählen Sie eine Bilddatei oder ein Foto aus <strong>Fotos</strong> unter Medien in der Seitenleiste des Fensters.</td></tr>
+        <tr><th scope="row">Vorzeigen</th><td class="ios" data-label="iPhone und iPad">Tippen Sie auf eine Karte, um Vorder- und Rückseite zu sehen. <span class="path">Profil → Meine Karten zeigen</span> öffnet alle groß.</td><td class="mac" data-label="Mac">Wählen Sie eine Karte aus, um ihre Angaben und Fotos zu sehen.</td></tr>
+      </tbody>
+    </table>
 
     <h2 id="summary">Übersicht und Gasverbrauch</h2>
     <div class="with-shot">

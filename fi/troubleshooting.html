@@ -71,7 +71,7 @@
 <div class="doc-hero" style="--photo:url('../images/wreck-hatch.jpg')">
   <div class="wrap">
     <h1>Vianmääritys</h1>
-    <p>Etsi ongelmasi alta. Jokainen alkaa nopeimmasta tarkistettavasta asiasta. Päivitetty 18. marraskuuta 2026.</p>
+    <p>Etsi ongelmasi alta. Jokainen alkaa nopeimmasta tarkistettavasta asiasta. Päivitetty 30. marraskuuta 2026.</p>
   </div>
 </div>
 
@@ -87,6 +87,7 @@
       <li><a href="#numbers">Kaasu ja SAC</a></li>
       <li><a href="#photos">Kuvat</a></li>
       <li><a href="#sites">Kohteet ja kello</a></li>
+      <li><a href="#cards">Kortit</a></li>
       <li><a href="#send-log">Lähetä raportti</a></li>
     </ol>
     </details>
@@ -125,7 +126,15 @@
       </details>
       <details id="no-new-dives">
         <summary>”Ei uusia sukelluksia”</summary>
-        <p>Vain edellistä latausta uudemmat sukellukset haetaan. Jos poistit sukelluksen ja haluat sen takaisin, laita päälle <strong>Lataa kaikki tietokoneen sukellukset</strong> ja lataa uudelleen. Lokikirjassasi jo olevat sukellukset ohitetaan.</p>
+        <p>Vain lokikirjasi uusinta tämän tietokoneen sukellusta uudemmat sukellukset ladataan. Jos poistit vanhemman sukelluksen ja haluat sen takaisin, laita päälle <strong>Lataa kaikki tietokoneen sukellukset</strong> ja lataa uudelleen. Lokikirjassasi jo olevat sukellukset ohitetaan.</p>
+      </details>
+      <details id="deleted-came-back">
+        <summary>Poistamani sukellus palasi latauksen jälkeen</summary>
+        <p>Jos se oli kyseisen tietokoneen uusin sukellus, sitä ei enää ole lokikirjassasi, joten seuraava lataus tarjoaa sitä uutena. Jättääksesi sen pois poista sen valinta ennen kuin valitset <strong>Pidä</strong>. Sitä tarjotaan uudelleen, kunnes lokikirjassasi on uudempi sukellus kyseiseltä tietokoneelta.</p>
+      </details>
+      <details id="dive-number">
+        <summary>Palauttamallani sukelluksella on eri numero</summary>
+        <p>Vanhempi sukellus saa käyttämättömän numeron sitä edeltävän ja seuraavan sukelluksen väliltä. Jos sellaista ei ole, se saa seuraavan numeron uusimman sukelluksesi jälkeen. Voit vaihtaa sukelluksen numeron valitsemalla <strong>Muokkaa</strong>.</p>
       </details>
       <details id="download-stopped">
         <summary>Lataus pysähtyi kesken</summary>
@@ -336,6 +345,28 @@
       <details id="watch-spot-gone">
         <summary>Paikka katosi kellosta</summary>
         <p>Näin on tarkoitus. Paikka poistuu kellosta, kun se on vahvistettu tai hylätty iPhonessa. Vahvistettu paikka on kohde lokikirjassasi ja synkronoituu muihin laitteisiisi.</p>
+      </details>
+    </div>
+    </section>
+
+    <section class="faq-group">
+    <h2 id="cards">Sukelluskortit</h2>
+    <div class="faq">
+      <details id="card-misread">
+        <summary>Kortin tiedot luettiin väärin tai ei lainkaan</summary>
+        <p>Kortin lukeminen on ehdotus: jokainen sen täyttämä kenttä luetellaan oranssilla, jotta voit tarkistaa sen, ja voit kirjoittaa minkä tahansa niistä uudelleen. Kiiltävä, kohokuvioitu tai holografinen teksti luetaan epävarmemmin. Ota kuva suoraan edestä tasaisessa valossa ilman heijastuksia niin, että kortti täyttää suurimman osan kuvasta. Monessa kortissa tiedot on painettu takapuolelle, joten lisää molemmat puolet.</p>
+      </details>
+      <details id="card-agency">
+        <summary>Tallenna pysyy harmaana uudessa kortissa</summary>
+        <p>Kortti tarvitsee järjestön. Uudella kortilla ei aluksi ole sitä, ja kortin teksti täyttää sen vain, kun järjestön nimi on painettu korttiin. Valitse se kohdassa <strong>Järjestö</strong> ja tallenna sitten.</p>
+      </details>
+      <details id="card-duplicate">
+        <summary>Lisäsin kortin uudelleen ja yksi kopio katosi</summary>
+        <p>Kaksi korttia, joilla on sama järjestö, kurssi ja kortin numero, ovat sama sukelluskortti, joten Thermocline säilyttää yhden kopion ja sen kuvat. Ensin tallennetaan palautuspiste nimeltä <strong>Ennen kaksoiskappaleiden yhdistämistä</strong> (<span class="path">Profiili → Tietosi → Palautuspisteet</span> iPhonella, <span class="path">Asetukset → Palautuspisteet</span> Macilla). Vaihtaaksesi kortin kuvat avaa kortti, valitse <strong>Muokkaa</strong> ja korvaa ne.</p>
+      </details>
+      <details id="card-mac-choose">
+        <summary>Macilla Valitse kuva… ei tehnyt mitään</summary>
+        <p>Mac-buildit ennen 23:a ohittivat valitun kuvan. Päivitä Mac-sovellus ja valitse kuva uudelleen.</p>
       </details>
     </div>
     </section>

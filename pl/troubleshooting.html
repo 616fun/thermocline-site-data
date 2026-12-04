@@ -71,7 +71,7 @@
 <div class="doc-hero" style="--photo:url('../images/wreck-hatch.jpg')">
   <div class="wrap">
     <h1>Rozwiązywanie problemów</h1>
-    <p>Znajdź swój problem poniżej. Przy każdym najpierw podano to, co najszybciej sprawdzić. Zaktualizowano 18 listopada 2026.</p>
+    <p>Znajdź swój problem poniżej. Przy każdym najpierw podano to, co najszybciej sprawdzić. Zaktualizowano 30 listopada 2026.</p>
   </div>
 </div>
 
@@ -87,6 +87,7 @@
       <li><a href="#numbers">Gaz i SAC</a></li>
       <li><a href="#photos">Zdjęcia</a></li>
       <li><a href="#sites">Miejsca i zegarek</a></li>
+      <li><a href="#cards">Karty</a></li>
       <li><a href="#send-log">Wyślij zgłoszenie</a></li>
     </ol>
     </details>
@@ -125,7 +126,15 @@
       </details>
       <details id="no-new-dives">
         <summary>„Brak nowych nurkowań”</summary>
-        <p>Pobierane są tylko nurkowania nowsze niż ostatnie pobranie. Jeśli usunięto nurkowanie i chcesz je odzyskać, włącz <strong>Pobierz wszystkie nurkowania z komputera</strong> i pobierz ponownie. Nurkowania, które już są w logbooku, są pomijane.</p>
+        <p>Pobierane są tylko nurkowania nowsze niż najnowsze nurkowanie z tego komputera w Twoim logbooku. Jeśli usunięto starsze nurkowanie i chcesz je odzyskać, włącz <strong>Pobierz wszystkie nurkowania z komputera</strong> i pobierz ponownie. Nurkowania, które już są w logbooku, są pomijane.</p>
+      </details>
+      <details id="deleted-came-back">
+        <summary>Usunięte nurkowanie wróciło po pobraniu</summary>
+        <p>Jeśli było to najnowsze nurkowanie z tego komputera, nie ma go już w logbooku, więc następne pobieranie proponuje je jako nowe. Aby je pominąć, odznacz je przed <strong>Zachowaj</strong>. Będzie proponowane ponownie, dopóki w logbooku nie pojawi się nowsze nurkowanie z tego komputera.</p>
+      </details>
+      <details id="dive-number">
+        <summary>Odzyskane nurkowanie ma inny numer</summary>
+        <p>Starsze nurkowanie dostaje wolny numer między nurkowaniem przed nim i po nim. Jeśli takiego nie ma, dostaje kolejny numer po Twoim najnowszym nurkowaniu. Numer nurkowania możesz zmienić po wybraniu <strong>Edycja</strong>.</p>
       </details>
       <details id="download-stopped">
         <summary>Pobieranie zatrzymało się w połowie</summary>
@@ -336,6 +345,28 @@
       <details id="watch-spot-gone">
         <summary>Punkt zniknął z zegarka</summary>
         <p>Tak ma być. Punkt znika z zegarka, gdy zostanie potwierdzony lub odrzucony na iPhonie. Potwierdzony punkt jest miejscem w Twoim logbooku i synchronizuje się z innymi urządzeniami.</p>
+      </details>
+    </div>
+    </section>
+
+    <section class="faq-group">
+    <h2 id="cards">Karty certyfikacyjne</h2>
+    <div class="faq">
+      <details id="card-misread">
+        <summary>Dane karty zostały odczytane błędnie albo wcale</summary>
+        <p>Odczyt karty to tylko propozycja: każde uzupełnione pole jest wypisane na pomarańczowo, żeby można było je sprawdzić, a każde z nich możesz nadpisać. Błyszczące, wypukłe lub holograficzne litery odczytują się gorzej. Zrób zdjęcie na wprost, w równym świetle bez odblasków, tak aby karta wypełniała większość kadru. Wiele kart ma dane wydrukowane na odwrocie, więc dodaj obie strony.</p>
+      </details>
+      <details id="card-agency">
+        <summary>Przycisk Zachowaj jest wyszarzony przy nowej karcie</summary>
+        <p>Karta potrzebuje federacji. Nowa karta zaczyna bez niej, a tekst karty uzupełnia ją tylko wtedy, gdy nazwa federacji jest na niej wydrukowana. Wybierz ją w polu <strong>Federacja</strong>, a potem zachowaj kartę.</p>
+      </details>
+      <details id="card-duplicate">
+        <summary>Karta dodana ponownie i jedna kopia zniknęła</summary>
+        <p>Dwie karty z tą samą federacją, kursem i numerem karty to ten sam certyfikat, więc Thermocline zachowuje jedną kopię, razem z jej zdjęciami. Najpierw zapisywany jest punkt przywracania o nazwie <strong>Przed scaleniem duplikatów</strong> (<span class="path">Profil → Twoje dane → Punkty przywracania</span> na iPhonie, <span class="path">Ustawienia → Punkty przywracania</span> na Macu). Aby zmienić zdjęcia karty, otwórz kartę, wybierz <strong>Edycja</strong> i zastąp je.</p>
+      </details>
+      <details id="card-mac-choose">
+        <summary>Na Macu Wybierz obraz… nic nie zrobił</summary>
+        <p>Kompilacje na Maca starsze niż 23 ignorowały wybrany obraz. Zaktualizuj aplikację na Macu i wybierz obraz ponownie.</p>
       </details>
     </div>
     </section>

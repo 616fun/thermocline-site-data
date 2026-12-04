@@ -71,7 +71,7 @@
 <div class="doc-hero" style="--photo:url('../images/wreck-hatch.jpg')">
   <div class="wrap">
     <h1>Problemlösung</h1>
-    <p>Suchen Sie Ihr Problem unten. Jedes beginnt mit dem, was Sie am schnellsten prüfen können. Stand: 18. November 2026.</p>
+    <p>Suchen Sie Ihr Problem unten. Jedes beginnt mit dem, was Sie am schnellsten prüfen können. Stand: 30. November 2026.</p>
   </div>
 </div>
 
@@ -87,6 +87,7 @@
       <li><a href="#numbers">Gas und AMV</a></li>
       <li><a href="#photos">Fotos</a></li>
       <li><a href="#sites">Tauchplätze und die Watch</a></li>
+      <li><a href="#cards">Karten</a></li>
       <li><a href="#send-log">Einen Bericht senden</a></li>
     </ol>
     </details>
@@ -125,7 +126,15 @@
       </details>
       <details id="no-new-dives">
         <summary>„Keine neuen Tauchgänge“</summary>
-        <p>Nur Tauchgänge, die neuer als Ihr letzter Download sind, werden geholt. Wenn Sie einen Tauchgang gelöscht haben und ihn zurückmöchten, schalten Sie <strong>Jeden Tauchgang auf dem Computer herunterladen</strong> ein und laden Sie erneut herunter. Tauchgänge, die schon in Ihrem Logbuch sind, werden übersprungen.</p>
+        <p>Nur Tauchgänge, die neuer als der neueste Tauchgang dieses Computers in Ihrem Logbuch sind, werden heruntergeladen. Wenn Sie einen älteren Tauchgang gelöscht haben und ihn zurückmöchten, schalten Sie <strong>Jeden Tauchgang auf dem Computer herunterladen</strong> ein und laden Sie erneut herunter. Tauchgänge, die schon in Ihrem Logbuch sind, werden übersprungen.</p>
+      </details>
+      <details id="deleted-came-back">
+        <summary>Ein gelöschter Tauchgang ist nach einem Download zurückgekommen</summary>
+        <p>Wenn es der neueste Tauchgang von diesem Computer war, ist er nicht mehr in Ihrem Logbuch, und der nächste Download bietet ihn als neu an. Um ihn wegzulassen, entfernen Sie vor <strong>Behalten</strong> sein Häkchen. Er wird wieder angeboten, bis ein neuerer Tauchgang von diesem Computer in Ihrem Logbuch ist.</p>
+      </details>
+      <details id="dive-number">
+        <summary>Ein zurückgeholter Tauchgang hat eine andere Nummer</summary>
+        <p>Ein älterer Tauchgang bekommt die freie Nummer zwischen dem Tauchgang davor und dem danach. Gibt es keine, bekommt er die nächste Nummer nach Ihrem neuesten Tauchgang. Die Nummer eines Tauchgangs können Sie unter <strong>Bearbeiten</strong> ändern.</p>
       </details>
       <details id="download-stopped">
         <summary>Der Download hat mittendrin aufgehört</summary>
@@ -336,6 +345,28 @@
       <details id="watch-spot-gone">
         <summary>Eine Stelle ist von der Uhr verschwunden</summary>
         <p>Das ist so vorgesehen. Eine Stelle verlässt die Uhr, sobald sie auf dem iPhone bestätigt oder verworfen wurde. Eine bestätigte Stelle ist ein Tauchplatz in Ihrem Logbuch und wird mit Ihren anderen Geräten synchronisiert.</p>
+      </details>
+    </div>
+    </section>
+
+    <section class="faq-group">
+    <h2 id="cards">Brevetkarten</h2>
+    <div class="faq">
+      <details id="card-misread">
+        <summary>Die Angaben einer Karte wurden falsch oder gar nicht gelesen</summary>
+        <p>Das Lesen einer Karte ist ein Vorschlag: Jedes ausgefüllte Feld wird in Orange aufgelistet, damit Sie es prüfen können, und Sie können jedes davon überschreiben. Glänzende, erhabene oder holografische Schrift wird weniger zuverlässig gelesen. Fotografieren Sie die Karte gerade von vorn, bei gleichmäßigem Licht ohne Spiegelungen, sodass sie den größten Teil des Bildes ausfüllt. Viele Karten tragen die Angaben auf der Rückseite, fügen Sie also beide Seiten hinzu.</p>
+      </details>
+      <details id="card-agency">
+        <summary>Sichern bleibt bei einer neuen Karte grau</summary>
+        <p>Eine Karte braucht einen Verband. Eine neue Karte hat noch keinen, und der Text der Karte füllt ihn nur aus, wenn der Name des Verbands aufgedruckt ist. Wählen Sie ihn unter <strong>Verband</strong> und sichern Sie dann.</p>
+      </details>
+      <details id="card-duplicate">
+        <summary>Ich habe eine Karte noch einmal hinzugefügt, und eine Kopie ist verschwunden</summary>
+        <p>Zwei Karten mit demselben Verband, Kurs und derselben Kartennummer sind dasselbe Brevet, daher behält Thermocline eine Kopie, mit deren Fotos. Vorher wird ein Wiederherstellungspunkt namens <strong>Vor dem Zusammenführen von Duplikaten</strong> gesichert (<span class="path">Profil → Ihre Daten → Wiederherstellungspunkte</span> auf dem iPhone, <span class="path">Einstellungen → Wiederherstellungspunkte</span> auf dem Mac). Um die Fotos einer Karte zu ändern, öffnen Sie die Karte, wählen <strong>Bearbeiten</strong> und ersetzen sie.</p>
+      </details>
+      <details id="card-mac-choose">
+        <summary>Auf dem Mac hat „Bild auswählen …“ nichts bewirkt</summary>
+        <p>Mac-Builds vor 23 haben das gewählte Bild ignoriert. Aktualisieren Sie die Mac-App und wählen Sie es erneut.</p>
       </details>
     </div>
     </section>

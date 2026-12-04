@@ -71,7 +71,7 @@
 <div class="doc-hero" style="--photo:url('../images/wreck-hatch.jpg')">
   <div class="wrap">
     <h1>Dépannage</h1>
-    <p>Trouvez votre problème ci-dessous. Chacun commence par la vérification la plus rapide. Mis à jour le 18 novembre 2026.</p>
+    <p>Trouvez votre problème ci-dessous. Chacun commence par la vérification la plus rapide. Mis à jour le 30 novembre 2026.</p>
   </div>
 </div>
 
@@ -87,6 +87,7 @@
       <li><a href="#numbers">Gaz et SAC</a></li>
       <li><a href="#photos">Photos</a></li>
       <li><a href="#sites">Sites et la Watch</a></li>
+      <li><a href="#cards">Cartes</a></li>
       <li><a href="#send-log">Envoyer un rapport</a></li>
     </ol>
     </details>
@@ -125,7 +126,15 @@
       </details>
       <details id="no-new-dives">
         <summary>« Aucune nouvelle plongée »</summary>
-        <p>Seules les plongées plus récentes que votre dernier téléchargement sont récupérées. Si vous avez supprimé une plongée et voulez la récupérer, activez <strong>Télécharger toutes les plongées de l'ordinateur</strong> et téléchargez à nouveau. Les plongées déjà dans votre carnet sont ignorées.</p>
+        <p>Seules les plongées plus récentes que la dernière plongée de cet ordinateur dans votre carnet sont téléchargées. Si vous avez supprimé une plongée plus ancienne et voulez la récupérer, activez <strong>Télécharger toutes les plongées de l'ordinateur</strong> et téléchargez à nouveau. Les plongées déjà dans votre carnet sont ignorées.</p>
+      </details>
+      <details id="deleted-came-back">
+        <summary>Une plongée supprimée est revenue après un téléchargement</summary>
+        <p>Si c'était la plongée la plus récente de cet ordinateur, elle n'est plus dans votre carnet, et le téléchargement suivant la propose comme nouvelle. Pour l'écarter, décochez-la avant <strong>Garder</strong>. Elle est proposée à nouveau jusqu'à ce qu'une plongée plus récente de cet ordinateur soit dans votre carnet.</p>
+      </details>
+      <details id="dive-number">
+        <summary>Une plongée récupérée a un autre numéro</summary>
+        <p>Une plongée plus ancienne prend le numéro libre entre la plongée d'avant et celle d'après. S'il n'y en a pas, elle prend le numéro qui suit votre plongée la plus récente. Vous pouvez changer le numéro d'une plongée dans <strong>Modifier</strong>.</p>
       </details>
       <details id="download-stopped">
         <summary>Le téléchargement s'est arrêté en cours de route</summary>
@@ -336,6 +345,28 @@
       <details id="watch-spot-gone">
         <summary>Un point a disparu de la montre</summary>
         <p>C'est normal. Un point quitte la montre une fois confirmé ou rejeté sur l'iPhone. Un point confirmé est un site de votre carnet et se synchronise avec vos autres appareils.</p>
+      </details>
+    </div>
+    </section>
+
+    <section class="faq-group">
+    <h2 id="cards">Cartes de niveau</h2>
+    <div class="faq">
+      <details id="card-misread">
+        <summary>Les informations d'une carte ont été mal lues, ou pas du tout</summary>
+        <p>La lecture d'une carte est une suggestion : chaque champ rempli est listé en orange pour que vous puissiez le vérifier, et vous pouvez remplacer chacun d'eux. Les lettres brillantes, en relief ou holographiques sont lues moins bien. Prenez la photo bien de face, sous une lumière uniforme sans reflets, la carte occupant la plus grande partie de l'image. Beaucoup de cartes impriment les détails au verso : ajoutez donc les deux faces.</p>
+      </details>
+      <details id="card-agency">
+        <summary>Enregistrer reste grisé sur une nouvelle carte</summary>
+        <p>Une carte a besoin d'un organisme. Une nouvelle carte n'en a pas, et le texte de la carte ne le remplit que si le nom de l'organisme y est imprimé. Choisissez-le sous <strong>Organisme</strong>, puis enregistrez.</p>
+      </details>
+      <details id="card-duplicate">
+        <summary>J'ai ajouté une carte une seconde fois et une copie a disparu</summary>
+        <p>Deux cartes avec le même organisme, le même cours et le même numéro de carte sont le même niveau : Thermocline garde donc une seule copie, avec ses photos. Un point de restauration nommé <strong>Avant de fusionner des doublons</strong> est enregistré avant (<span class="path">Profil → Vos données → Points de restauration</span> sur iPhone, <span class="path">Réglages → Points de restauration</span> sur le Mac). Pour changer les photos d'une carte, ouvrez la carte, choisissez <strong>Modifier</strong> et remplacez-les.</p>
+      </details>
+      <details id="card-mac-choose">
+        <summary>Sur le Mac, « Choisir une image… » ne faisait rien</summary>
+        <p>Les versions Mac antérieures à 23 ignoraient l'image choisie. Mettez à jour l'app Mac et choisissez-la à nouveau.</p>
       </details>
     </div>
     </section>

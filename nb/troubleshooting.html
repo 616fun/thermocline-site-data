@@ -71,7 +71,7 @@
 <div class="doc-hero" style="--photo:url('../images/wreck-hatch.jpg')">
   <div class="wrap">
     <h1>Feilsøking</h1>
-    <p>Finn problemet ditt nedenfor. Hvert av dem starter med det raskeste du kan sjekke. Oppdatert 18. november 2026.</p>
+    <p>Finn problemet ditt nedenfor. Hvert av dem starter med det raskeste du kan sjekke. Oppdatert 30. november 2026.</p>
   </div>
 </div>
 
@@ -87,6 +87,7 @@
       <li><a href="#numbers">Gass og SAC</a></li>
       <li><a href="#photos">Bilder</a></li>
       <li><a href="#sites">Dykkesteder og klokken</a></li>
+      <li><a href="#cards">Kort</a></li>
       <li><a href="#send-log">Send en rapport</a></li>
     </ol>
     </details>
@@ -125,7 +126,15 @@
       </details>
       <details id="no-new-dives">
         <summary>«Ingen nye dykk»</summary>
-        <p>Bare dykk som er nyere enn forrige nedlasting, hentes. Hvis du har slettet et dykk og vil ha det tilbake, slår du på <strong>Last ned alle dykkene på computeren</strong> og laster ned igjen. Dykk som allerede er i loggboken din, hoppes over.</p>
+        <p>Bare dykk som er nyere enn det nyeste dykket fra denne computeren i loggboken din, lastes ned. Hvis du har slettet et eldre dykk og vil ha det tilbake, slår du på <strong>Last ned alle dykkene på computeren</strong> og laster ned igjen. Dykk som allerede er i loggboken din, hoppes over.</p>
+      </details>
+      <details id="deleted-came-back">
+        <summary>Et dykk jeg slettet, kom tilbake etter en nedlasting</summary>
+        <p>Hvis det var det nyeste dykket fra den computeren, er det ikke lenger i loggboken din, så neste nedlasting tilbyr det som nytt. For å utelate det fjerner du haken før du velger <strong>Behold</strong>. Det tilbys igjen til et nyere dykk fra den computeren er i loggboken din.</p>
+      </details>
+      <details id="dive-number">
+        <summary>Et dykk jeg hentet tilbake, har et annet nummer</summary>
+        <p>Et eldre dykk får det ubrukte nummeret mellom dykkene før og etter det. Finnes det ikke noe, får det neste nummer etter det nyeste dykket ditt. Du kan endre nummeret på et dykk i <strong>Rediger</strong>.</p>
       </details>
       <details id="download-stopped">
         <summary>Nedlastingen stoppet halvveis</summary>
@@ -336,6 +345,28 @@
       <details id="watch-spot-gone">
         <summary>En posisjon forsvant fra klokken</summary>
         <p>Det er forventet. En posisjon forsvinner fra klokken når den er bekreftet eller forkastet på iPhonen. En bekreftet posisjon er et dykkested i loggboken din og synkroniseres til de andre enhetene dine.</p>
+      </details>
+    </div>
+    </section>
+
+    <section class="faq-group">
+    <h2 id="cards">Sertifikatkort</h2>
+    <div class="faq">
+      <details id="card-misread">
+        <summary>Opplysningene på et kort ble lest feil, eller ikke i det hele tatt</summary>
+        <p>Lesingen av kortet er et forslag: hvert felt den fylte ut, er listet i oransje så du kan sjekke det, og du kan skrive over hvilket som helst av dem. Blank, preget eller holografisk skrift leses mindre pålitelig. Ta bildet rett forfra, i jevnt lys uten gjenskinn, med kortet over det meste av bildet. Mange kort har opplysningene på baksiden, så legg til begge sidene.</p>
+      </details>
+      <details id="card-agency">
+        <summary>Lagre forblir grå på et nytt kort</summary>
+        <p>Et kort trenger en organisasjon. Et nytt kort starter uten, og teksten på kortet fyller den bare ut når navnet på organisasjonen står trykt. Velg den under <strong>Organisasjon</strong>, og lagre.</p>
+      </details>
+      <details id="card-duplicate">
+        <summary>Jeg la til et kort igjen, og én kopi forsvant</summary>
+        <p>To kort med samme organisasjon, kurs og kortnummer er samme sertifikat, så Thermocline beholder én kopi, med bildene til den kopien. Et gjenopprettingspunkt med navnet <strong>Før duplikater slås sammen</strong> lagres først (<span class="path">Profil → Dataene dine → Gjenopprettingspunkter</span> på iPhone, <span class="path">Innstillinger → Gjenopprettingspunkter</span> på Macen). For å endre bildene på et kort åpner du kortet, velger <strong>Rediger</strong> og bytter dem ut.</p>
+      </details>
+      <details id="card-mac-choose">
+        <summary>På Macen gjorde Velg bilde… ingenting</summary>
+        <p>Mac-bygg før 23 ignorerte det valgte bildet. Oppdater Mac-appen og velg bildet igjen.</p>
       </details>
     </div>
     </section>
